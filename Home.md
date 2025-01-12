@@ -8,6 +8,7 @@ Look at the sidebar --->
 
 * Import
 * Setting up
-* Create style
+* Read [philosophy](https://github.com/Limekys/LimeUI/wiki/Philosophy)
+* Create a [style](https://github.com/Limekys/LimeUI/wiki/Styles)
 * Create and render UI
 * Create first element
