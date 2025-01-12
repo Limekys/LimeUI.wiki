@@ -10,6 +10,11 @@ Black transparent area. Use to darken an area or the whole screen, e.g. for a po
 # LuiButton
 It's just a button.
 
+_Example:_
+```
+btn_exit = new LuiButton(, , , , "btnExit", "Exit game", function() { game_end() });
+```
+
 # LuiCheckbox
 A button with a boolean value, either marked or unmarked.
 
@@ -24,6 +29,11 @@ An element for a drop-down list.
 
 # LuiPanel
 A visually visible container for placing elements in it.
+
+_Example:_
+```
+panel_menu = new LuiPanel( , , , , "panelMainMenu");
+```
 
 # LuiProgressBar
 A progress bar/loading/filling anything.
@@ -48,6 +58,11 @@ Tab, used for LuiTabGroup. //???//ссылка на LuiTabGroup//???//
 
 # LuiText
 Just a text.
+
+_Example:_
+```
+text_main_menu = new LuiText(, , , , "textMainMenu", "Main menu", true);
+```
 
 # LuiTextbox
 A field for entering text.
