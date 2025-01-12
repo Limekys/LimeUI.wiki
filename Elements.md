@@ -245,15 +245,15 @@ Slider with a limited value from and to, e.g. to change the volume.
 
 _Syntax:_
 ```
-syntax code
+LuiSlider([x], [y], [width], [height], [name], [value_min], [value_max], [value], [rounding], [callback]);
 ```
 
 _Functions:_
-* Functions - description
+* setRounding(value) - Sets the rounding rule for the value (0 - no rounding, 0.1 - round to tenths...).
 
 _Example:_
 ```
-example code
+slider_music = new LuiSlider(, , , , "sliderMusic", 0, 100, 75, 1);
 ```
 
 # LuiSprite
