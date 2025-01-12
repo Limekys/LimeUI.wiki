@@ -27,15 +27,40 @@ The basic constructor of all elements, which contains all the basic functions an
 
 _Syntax:_
 ```
-syntax code
+LuiBase();
 ```
 
 _Functions:_
-* Functions - description
+* setName(string) - Set element name. Used for get element from main ui container via getElement(string).
+* setFocus() - Set focus on an element.
+* removeFocus() - Remove focus from element.
+* activate() - Activate an element.
+* deactivate() - Deactivate an element.
+* setVivisble(visible) - Set element visibility.
+* setVisibilitySwitching(bool) - Enable or disable visibility switching by function setVisible().
+* ignoreMouseHover(ignore) - Sets the flag to ignore mouse hovering over an interactive element.
+* addContent(elements) - Add elements in this element.
+* get() - Get value of this element.
+* set(value) - Set value of this element.
+* setTooltip(string) - Set popup text to element when mouse on it.
+* setBinding(_source, _variable) - Binds the object/struct variable to the element value.
+* setHalign(halign) - Set horizontal element aligment (fa_left, fa_center, fa_right).
+* setValign(valign) - Set vertical element aligment (fa_top, fa_middle, fa_bottom).
+* setStyle(style_struct) - Set style to an element.
+* getStyle() - Returns style struct of an element.
+* setCallback() - Set callback function to an interactive element.
+* isInteracting() - Checks if there is any interaction with UI at the moment using mouse or keyboard.
+* isInteractingMouse() - Checks if there is any interaction with UI at the moment using mouse.
+* isInteractingKeyboard() - Checks if there is any interaction with UI at the moment using keyboard.
+* update() - The logic for updating an element and its children.
+* render() - Drawing of an element and its children.
+* renderDebug() - Drawing debug info of an element and its children.
+* destroy() - Destroy an element.
+* destroyContent() - Destroy childrens elements of an element.
 
 _Example:_
 ```
-example code
+base_element = new LuiBase();
 ```
 
 # LuiBlockArea
