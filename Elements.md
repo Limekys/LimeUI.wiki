@@ -282,19 +282,21 @@ sprite_car_4 = new LuiSprite( , , , 256, , sCarFlip, , , , false);
 # LuiSpriteButton
 _Description:_
 
-A sprite that is a button.
+This item displays the specified sprite with certain settings but works like a button.
 
 _Syntax:_
 ```
-syntax code
+LuiSpriteButton([x], [y], [width], [height], [name], sprite, [subimg], [color], [alpha], [maintain_aspect], [callback]);
 ```
 
 _Functions:_
-* Functions - description
+* setColorBlend(color) - Set blend color for sprite.
 
 _Example:_
 ```
-example code
+sprite_youtube = new LuiSpriteButton(, , , 64, , sYoutube_64px, , , , , function() {
+    url_open("https://www.youtube.com/@Limekys")
+});
 ```
 
 # LuiTabGroup
