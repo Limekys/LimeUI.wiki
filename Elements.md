@@ -13,6 +13,7 @@ LuiMain();
 _Functions:_
 * update() - All logic of UI (Should be placed in step event)
 * render() - Draw UI
+* getElement(name) - Get element by its name
 
 _Example:_
 ```
