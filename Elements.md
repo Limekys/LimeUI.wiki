@@ -261,19 +261,22 @@ slider_music = new LuiSlider(, , , , "sliderMusic", 0, 100, 75, 1);
 # LuiSprite
 _Description:_
 
-Just a sprite.
+This item displays the specified sprite with certain settings.
 
 _Syntax:_
 ```
-syntax code
+LuiSprite([x], [y], [width], [height], [name], sprite, [subimg], [color], [alpha], [maintain_aspect]);
 ```
 
 _Functions:_
-* Functions - description
+* setSprite(sprite) - Set sprite.
 
 _Example:_
 ```
-example code
+sprite_car_1 = new LuiSprite( , , , 256, , sCar);
+sprite_car_2 = new LuiSprite( , , , 256, , sCar, , , , false);
+sprite_car_3 = new LuiSprite( , , , 256, , sCarFlip);
+sprite_car_4 = new LuiSprite( , , , 256, , sCarFlip, , , , false);
 ```
 
 # LuiSpriteButton
