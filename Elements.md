@@ -146,33 +146,42 @@ Drop-down list.
 
 _Syntax:_
 ```
-syntax code
+LuiDropDown([x], [y], [width], [height], [name], [hint], [callback]);
 ```
 
 _Functions:_
-* Functions - description
+* addItems(items) - Add LuiDropDownItem's
 
 _Example:_
 ```
-example code
+dropdown_menu = new LuiDropDown( , , , , , "Select theme...").set("Dark").setTooltip("Change UI theme");
 ```
 
 # LuiDropDownItem
 _Description:_
 
-An element for a drop-down list.
+An element for a drop-down list. _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
 
 _Syntax:_
 ```
-syntax code
+LuiDropDownItem([name], [text], [callback])
 ```
 
 _Functions:_
-* Functions - description
+* none
 
 _Example:_
 ```
-example code
+drop_item1 = new LuiDropDownItem( , "Dark", function() {
+	with(oDemo) { my_ui.setStyle(demo_style_dark) }
+});
+drop_item2 = new LuiDropDownItem( , "Light", function() {
+	with(oDemo) { my_ui.setStyle(demo_style_light) }
+});
+drop_item3 = new LuiDropDownItem( , "Modern", function() { 
+	with(oDemo) { my_ui.setStyle(demo_style_modern) }
+});
+dropdown_menu.addItems([drop_item1, drop_item2, drop_item3]);
 ```
 
 # LuiPanel
