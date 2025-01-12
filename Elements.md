@@ -110,15 +110,15 @@ A button with a boolean value, either marked or unmarked.
 
 _Syntax:_
 ```
-syntax code
+LuiCheckbox([x], [y], [width], [height], [name], [value], [callback]);
 ```
 
 _Functions:_
-* Functions - description
+* setPinMargin(value) - Set pin margin in checkbox. //???//Add here screenshot with description//???//
 
 _Example:_
 ```
-example code
+checkbox_fullscreen = new LuiCheckbox(, , 48, 48, "checkboxFullscreen", false);
 ```
 
 # LuiContainer
