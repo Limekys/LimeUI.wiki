@@ -19,6 +19,9 @@ An empty, invisible container for elements.
 # LuiDropDown
 Drop-down list.
 
+# LuiDropDownItem
+An element for a drop-down list.
+
 # LuiPanel
 A visually visible container for placing elements in it.
 
