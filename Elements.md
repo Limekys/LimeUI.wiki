@@ -150,7 +150,7 @@ LuiDropDown([x], [y], [width], [height], [name], [hint], [callback]);
 ```
 
 _Functions:_
-* addItems(items) - Add LuiDropDownItem's
+* addItems(items) - Add [LuiDropDownItem](https://github.com/Limekys/LimeUI/wiki/Elements#luidropdownitem)'s
 
 _Example:_
 ```
