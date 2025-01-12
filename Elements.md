@@ -373,13 +373,18 @@ A field for entering text.
 
 _Syntax:_
 ```
-syntax code
+LuiTextbox([x], [y], [width], [height], [name], [start_text], [hint], [is_password], [max_length], [callback]);
 ```
 
 _Functions:_
-* Functions - description
+* none
 
 _Example:_
 ```
-example code
+new LuiTextbox( , , , , , , "login", false, , function () {
+    oDemo.demo_login = get();
+});
+new LuiTextbox( , , , , , , "password", true, , function () {
+    oDemo.demo_password = get();
+})
 ```
