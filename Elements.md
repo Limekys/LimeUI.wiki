@@ -310,7 +310,7 @@ LuiTabGroup([x], [y], [width], [height], [name], [tab_height]);
 ```
 
 _Functions:_
-* addTabs(tabs) - Add LuiTab's.
+* addTabs(tabs) - Add [LuiTab](https://github.com/Limekys/LimeUI/wiki/Elements#luitab)'s.
 * tabDeactivateAll() - Deactivate all tabs.
 
 _Example:_
@@ -321,19 +321,27 @@ tab_group = new LuiTabGroup( , , 550, 332, "LuiTabGroup", 46);
 # LuiTab
 _Description:_
 
-Tab, used for LuiTabGroup. //???//ссылка на LuiTabGroup//???//
+Tab, used for [LuiTabGroup](https://github.com/Limekys/LimeUI/wiki/Elements#luitabgroup). _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
 
 _Syntax:_
 ```
-syntax code
+LuiTab([name], [text]);
 ```
 
 _Functions:_
-* Functions - description
+* tabActivate() - Activate current tab.
+* tabDeactivate() - Deactivate current tab.
+* addContent(elements) - Works like usual addContent, but redirect add content to tab_container of this tab.
 
 _Example:_
 ```
-example code
+//Create tabs for tabGroup
+tab_panels = new LuiTab("tabPanels", "Panels").setIcon(sIconMenu);
+tab_search = new LuiTab("tabSearch", "Search").setIcon(sIconSearch);
+tab_sprites = new LuiTab("tabSprites", "Sprites").setIcon(sIconPalette);
+tab_about = new LuiTab("tabAbout", "About").setIcon(sIconInfo);
+//Add tabs to tabgroup
+tab_group.addTabs([tab_panels, tab_search, tab_sprites, tab_about]);
 ```
 
 # LuiText
