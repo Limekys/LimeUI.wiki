@@ -128,15 +128,15 @@ An empty, invisible container for elements.
 
 _Syntax:_
 ```
-syntax code
+LuiContainer([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
-* Functions - description
+* none
 
 _Example:_
 ```
-example code
+menu_container = new LuiContainer();
 ```
 
 # LuiDropDown
