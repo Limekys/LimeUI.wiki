@@ -90,15 +90,17 @@ It's just a button.
 
 _Syntax:_
 ```
-syntax code
+LuiButton([x], [y], [width], [height], [name], [text], [callback]);
 ```
 
 _Functions:_
-* Functions - description
+* setColor(color) - Set custom button color.
+* setIcon(sprite, scale) - Set icon sprite.
 
 _Example:_
 ```
 btn_exit = new LuiButton(, , , , "btnExit", "Exit game", function() { game_end() });
+btn_exit.setColor(c_red).setIcon(sprExitIcon);
 ```
 
 # LuiCheckbox
