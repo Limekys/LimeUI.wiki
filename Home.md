@@ -1,6 +1,6 @@
 Welcome to the LimeUI wiki!
 
-WIKI is not over 12.01.2025 at this time...
+WIKI is not over last update: 12.01.2025
 
 Look at the sidebar --->
 
