@@ -57,11 +57,25 @@ Tabbed panel.
 Tab, used for LuiTabGroup. //???//ссылка на LuiTabGroup//???//
 
 # LuiText
-Just a text.
+_Description:_
+
+Just a text. By default, the text will be drawn within the size of the element, for example, if the text length is 500 pixels and the size of the element itself is 200, the right part of the text will be cut off and will be replaced by "...". But you can set the _scale_to_fit_ parameter to **true** when creating the element. Then all the text will fit, but it will be squashed into the element's frame or stretched if the height and width of the text is smaller than the element's frame.
+
+_Syntax:_
+```
+LuiText([x], [y], [width], [height], [name], [text], [scale_to_fit]);
+```
+
+_Additional functions:_
+* setTextHalign(halign) - Set horizontal aligment of text.
+* setTextValign(valign) - Set vertical aligment of text.
 
 _Example:_
 ```
 text_main_menu = new LuiText(, , , , "textMainMenu", "Main menu", true);
+text_options = new LuiText(, , , , "textOptions", "Options", true).setTextHalign(fa_center);
+text_video = new LuiText(100, 200, 256, 32, "textVideo", "Video");
+text_video.setTextHalign(fa_right).setTextValign(fa_bottom);
 ```
 
 # LuiTextbox
