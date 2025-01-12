@@ -3,7 +3,7 @@ All these elements have initial 5 optional arguments x, y, width, height and nam
 # LuiMain
 _Description:_
 
-This is main UI container wich would be controll and render your UI.
+Main UI container wich would be controll and render your UI.
 
 _Syntax:_
 ```
@@ -66,19 +66,21 @@ base_element = new LuiBase();
 # LuiBlockArea
 _Description:_
 
-Black transparent area. Use to darken an area or the whole screen, e.g. for a pop-up message. //???//ссылка на LuiMessage//???//
+Black transparent area. Use to darken an area or the whole screen, e.g. for a pop-up message. Now used in [showLuiMessage](https://github.com/Limekys/LimeUI/wiki/Functions#showluimessage)
 
 _Syntax:_
 ```
-syntax code
+LuiBlockArea([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
-* Functions - description
+* setColor(color) - Set color for block area (default is c_black).
+* setAlpha(alpha) - Set alpha for block area (default is 0.5).
 
 _Example:_
 ```
-example code
+var _block_area = new LuiBlockArea(0, 0, display_get_gui_width(), display_get_gui_height(), "block_area");
+_block_area.setColor(c_red).setAlpha(0.25);
 ```
 
 # LuiButton
