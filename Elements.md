@@ -1,16 +1,71 @@
 All these elements have initial 5 optional arguments x, y, width, height and name which do not have to be specified. In case, if x and y of the element are not specified, it will be placed on the screen automatically depending on the context. If width and height are not specified, they will also be set automatically depending on the context, taking into account the default_min_width and default_min_height specified in the style. If you don't specify the name of the element, nothing bad will happen, but then you won't have access to the getElement function of the main LuiMain container for that element.
 
 # LuiMain
+_Description:_
+
 This is main UI container wich would be controll and render your UI.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiBase
+_Description:_
+
 The basic constructor of all elements, which contains all the basic functions and logic of each element.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiBlockArea
+_Description:_
+
 Black transparent area. Use to darken an area or the whole screen, e.g. for a pop-up message. //???//ссылка на LuiMessage//???//
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiButton
+_Description:_
+
 It's just a button.
+
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
 
 _Example:_
 ```
@@ -18,19 +73,91 @@ btn_exit = new LuiButton(, , , , "btnExit", "Exit game", function() { game_end()
 ```
 
 # LuiCheckbox
+_Description:_
+
 A button with a boolean value, either marked or unmarked.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiContainer
+_Description:_
+
 An empty, invisible container for elements.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiDropDown
+_Description:_
+
 Drop-down list.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiDropDownItem
+_Description:_
+
 An element for a drop-down list.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiPanel
+_Description:_
+
+_Description:_
+
 A visually visible container for placing elements in it.
+
+_Syntax:_
+```
+code
+```
+
+_Additional functions:_
+* Function
 
 _Example:_
 ```
@@ -38,25 +165,130 @@ panel_menu = new LuiPanel( , , , , "panelMainMenu");
 ```
 
 # LuiProgressBar
+_Description:_
+
 A progress bar/loading/filling anything.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiScrollPanel
+_Description:_
+
 Visually visible panel, but with the ability to scroll down/up.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiSlider
+_Description:_
+
 Slider with a limited value from and to, e.g. to change the volume.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiSprite
+_Description:_
+
 Just a sprite.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiSpriteButton
+_Description:_
+
 A sprite that is a button.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiTabGroup
+_Description:_
+
 Tabbed panel.
 
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
+
 # LuiTab
+_Description:_
+
 Tab, used for LuiTabGroup. //???//ссылка на LuiTabGroup//???//
+
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
 
 # LuiText
 _Description:_
@@ -81,4 +313,19 @@ text_video.setTextHalign(fa_right).setTextValign(fa_bottom);
 ```
 
 # LuiTextbox
+_Description:_
+
 A field for entering text.
+
+_Syntax:_
+```
+syntax code
+```
+
+_Additional functions:_
+* Functions - description
+
+_Example:_
+```
+example code
+```
