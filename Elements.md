@@ -160,7 +160,7 @@ dropdown_menu = new LuiDropDown( , , , , , "Select theme...").set("Dark").setToo
 # LuiDropDownItem
 _Description:_
 
-An element for a drop-down list. Used for LuiDropDown _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
+An element for a drop-down list. Used for [LuiDropDown](https://github.com/Limekys/LimeUI/wiki/Elements#luidropdown) _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
 
 _Syntax:_
 ```
