@@ -7,15 +7,16 @@ This is main UI container wich would be controll and render your UI.
 
 _Syntax:_
 ```
-syntax code
+LuiMain();
 ```
 
-_Additional functions:_
-* Functions - description
+_Functions:_
+* update() - All logic of UI (Should be placed in step event)
+* render() - Draw UI
 
 _Example:_
 ```
-example code
+game_ui = new LuiMain().setStyle(demo2_style);
 ```
 
 # LuiBase
@@ -28,7 +29,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -46,7 +47,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -64,7 +65,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -82,7 +83,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -100,7 +101,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -118,7 +119,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -136,7 +137,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -156,7 +157,7 @@ _Syntax:_
 code
 ```
 
-_Additional functions:_
+_Functions:_
 * Function
 
 _Example:_
@@ -174,7 +175,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -192,7 +193,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -210,7 +211,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -228,7 +229,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -246,7 +247,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -264,7 +265,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -282,7 +283,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
@@ -300,7 +301,7 @@ _Syntax:_
 LuiText([x], [y], [width], [height], [name], [text], [scale_to_fit]);
 ```
 
-_Additional functions:_
+_Functions:_
 * setTextHalign(halign) - Set horizontal aligment of text.
 * setTextValign(valign) - Set vertical aligment of text.
 
@@ -322,7 +323,7 @@ _Syntax:_
 syntax code
 ```
 
-_Additional functions:_
+_Functions:_
 * Functions - description
 
 _Example:_
