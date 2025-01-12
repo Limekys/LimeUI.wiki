@@ -302,19 +302,20 @@ sprite_youtube = new LuiSpriteButton(, , , 64, , sYoutube_64px, , , , , function
 # LuiTabGroup
 _Description:_
 
-Tabbed panel.
+Panel with tabs.
 
 _Syntax:_
 ```
-syntax code
+LuiTabGroup([x], [y], [width], [height], [name], [tab_height]);
 ```
 
 _Functions:_
-* Functions - description
+* addTabs(tabs) - Add LuiTab's.
+* tabDeactivateAll() - Deactivate all tabs.
 
 _Example:_
 ```
-example code
+tab_group = new LuiTabGroup( , , 550, 332, "LuiTabGroup", 46);
 ```
 
 # LuiTab
