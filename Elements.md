@@ -227,15 +227,17 @@ Visually visible panel, but with the ability to scroll down/up.
 
 _Syntax:_
 ```
-syntax code
+LuiScrollPanel([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
-* Functions - description
+* setSurfaceOffset(array:[left,right,top,bottom]) - Set surface offset.
+* cleanScrollPanel() - Clean surface panel from elements.
+* rearrangeElements() - Rearrange all elements in scroll panel.
 
 _Example:_
 ```
-example code
+scroll_panel = new LuiScrollPanel();
 ```
 
 # LuiSlider
