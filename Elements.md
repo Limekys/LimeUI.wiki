@@ -187,17 +187,15 @@ dropdown_menu.addItems([drop_item1, drop_item2, drop_item3]);
 # LuiPanel
 _Description:_
 
-_Description:_
-
 A visually visible container for placing elements in it.
 
 _Syntax:_
 ```
-code
+LuiPanel([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
-* Function
+* none
 
 _Example:_
 ```
@@ -211,15 +209,15 @@ A progress bar/loading/filling anything.
 
 _Syntax:_
 ```
-syntax code
+LuiProgressBar([x], [y], [width], [height], [name], [value_min], [value_max], [show_value], [value], [rounding]);
 ```
 
 _Functions:_
-* Functions - description
+* setRounding(value) - Sets the rounding rule for the value (0 - no rounding, 0.1 - round to tenths...).
 
 _Example:_
 ```
-example code
+demo_loading = new LuiProgressBar( , , , , , 0, 100, true, 0, 1);
 ```
 
 # LuiScrollPanel
