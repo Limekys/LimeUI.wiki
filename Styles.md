@@ -3,6 +3,7 @@
 Styles set the overall look of the entire UI. The LuiStyles constructor contains variables for sprites, colors, and other settings. Styles must be set before creating your UI, otherwise none of the elements will be visible, as almost every value is undefined by default. You can also create several different styles to change them “on the fly” in the future. Here is a general view of the constructor:
 
 ```
+///@arg {Struct} _style
 function LuiStyle(_style) constructor {
 	//Fonts
 	font_default = _style[$ "font_default"] ?? undefined;
@@ -57,6 +58,8 @@ function LuiStyle(_style) constructor {
 	color_scroll_slider_back = _style[$ "color_scroll_slider_back"] ?? c_gray;
 	color_dropdown = _style[$ "color_dropdown"] ?? c_white;
 	color_dropdown_border = _style[$ "color_dropdown_border"] ?? c_gray;
+	color_dropdown_item = _style[$ "color_dropdown_item"] ?? c_gray;
+	color_dropdown_item_border = _style[$ "color_dropdown_item_border"] ?? c_gray;
 	color_dropdown_arrow = _style[$ "color_dropdown_arrow"] ?? c_gray;
 	color_tooltip = _style[$ "color_tooltip"] ?? c_black;
 	color_tooltip_border = _style[$ "color_tooltip_border"] ?? c_black;
@@ -66,7 +69,7 @@ function LuiStyle(_style) constructor {
 	default_min_width = _style[$ "default_min_width"] ?? 32;
 	default_min_height = _style[$ "default_min_height"] ?? 32;
 	padding = _style[$ "padding"] ?? 16;
-	checkbox_pin_margin = _style[$ "checkbox_pin_margin"] ?? 6;
+	checkbox_pin_margin = _style[$ "checkbox_pin_margin"] ?? 0;
 	scroll_step = _style[$ "scroll_step"] ?? 32;
 	scroll_surface_offset = _style[$ "scroll_surface_offset"] ?? [0,0,0,0];
 	textbox_cursor = _style[$ "textbox_cursor"] ?? "|";
