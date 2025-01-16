@@ -4,7 +4,7 @@ WIKI is not over last update: 12.01.2025
 
 Look at the sidebar --->
 
-If you see //????// somewhere in the article or code, it means I haven't finalised that place yet.
+If you see //???// somewhere in the article or code, it means I haven't finalised that place yet.
 
 # Where to start?
 
