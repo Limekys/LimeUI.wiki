@@ -1,7 +1,7 @@
 # showLuiMessage
 _Description:_
 
-Show message with custom message text and button text.
+Show message with custom message text and button text. If you don't specify width and height, it will be set automatically based on the text size.
 
 _Syntax:_
 ```
