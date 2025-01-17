@@ -1,3 +1,5 @@
+WIP
+
 # Constructor
 
 Styles set the overall look of the entire UI. The LuiStyles constructor contains variables for sprites, colors, and other settings. Styles must be set before creating your UI, otherwise none of the elements will be visible, as almost every value is undefined by default. You can also create several different styles to change them “on the fly” in the future. Here is a general view of the constructor:
