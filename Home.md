@@ -9,6 +9,10 @@ If you see //???// somewhere in the article or code, it means I haven't finalise
 # Where to start?
 
 ## Download latest release
+[Go to "Releases" page](https://github.com/Limekys/LimeUI/releases) and download latest local package file (.yymps) from "Assets" section
+
+![image](https://github.com/user-attachments/assets/5dabcf71-c692-4d3d-9481-ecf044a5c11a)
+
 ## Import
 Go to "Tools" > "Import Local Package"
 
