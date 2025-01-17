@@ -82,7 +82,9 @@ To add your first element go to **Create** event and create [button element](htt
 hello_button = new LuiButton();
 game_ui.addContent(hello_button);
 ```
-Since we have not specified any dimensions or position for the button, it will be placed on the screen automatically. And since LuiMain creates an interface the same size as your game screen, the button will be stretched to its full width automatically. (//???// добавить больше инфы о том как работает addContent ссылку)
+Since we have not specified any dimensions or position for the button, it will be placed on the screen automatically. And since LuiMain creates an interface the same size as your game screen, the button will be stretched to its full width automatically. 
+
+* More info about how _addContent_ works you can find [HERE](https://github.com/Limekys/LimeUI/wiki/Adding-elements)
 
 We'll end up with something like this:
 ![image](https://github.com/user-attachments/assets/3646a3f0-98e8-4252-ace5-195c58bb8d11)
