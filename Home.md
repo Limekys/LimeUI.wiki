@@ -66,18 +66,18 @@ In **Step** event add update for game_ui:
 ```
 game_ui.update();
 ```
-In Draw GUI event add render for game_ui:
+In **Draw GUI** event add render for game_ui:
 ```
 game_ui.render();
 ```
-And in Clean Up event add destroy event of your ui:
+And in **Clean Up** event add destroy event of your ui:
 ```
 game_ui.destroy();
 ```
 Now your UI is ready, but if you run the game, you won't see anything because we haven't added any elements on it!
 
 ## Create first element
-To add your first element go to Create event and create button element and add it to game_ui:
+To add your first element go to **Create** event and create button element and add it to game_ui:
 ```
 hello_button = new LuiButton();
 game_ui.addContent(hello_button);
