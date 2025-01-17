@@ -8,6 +8,8 @@ If you see //???// somewhere in the article or code, it means I haven't finalise
 
 # Where to start?
 
+## Read [philosophy](https://github.com/Limekys/LimeUI/wiki/Philosophy)
+
 ## Download latest release
 [Go to "Releases" page](https://github.com/Limekys/LimeUI/releases) and download latest local package file (.yymps) from "Assets" section
 
@@ -29,7 +31,6 @@ If you already have LimeUI older version Game Maker ask you what to do with exis
 ## Setting up
 Go to "LuiSettings" script where you can change some initial settings
 
-## Read [philosophy](https://github.com/Limekys/LimeUI/wiki/Philosophy)
 ## Create a [style](https://github.com/Limekys/LimeUI/wiki/Styles)
 ## Create and render UI
 ## Create first element
