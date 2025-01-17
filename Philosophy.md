@@ -3,3 +3,33 @@ To make the UI system as easy to configure and perceive as possible in GML langu
 
 # How the system works at the moment
 //???//
+
+### Elements:
+- Container
+- Panel
+- ScrollPanel
+- Button
+- Checkbox
+- Text
+- Textbox
+- ProgressBar
+- Slider
+- Sprite
+- SpriteButton
+- DropdownList
+- TabGroup
+
+### Features:
+- Styles
+- Touch support
+- Tooltips
+- Separated logic and render
+
+### In development:
+- RadioButton
+- TreeView
+- ColorPicker
+- ProgressRing
+- Draggable windows
+- Keyboard controls binding
+- Animations
