@@ -27,6 +27,8 @@ If you already have LimeUI older version Game Maker ask you what to do with exis
 ![2025_01_17_19_21_GameMaker_80q1nkk9y3](https://github.com/user-attachments/assets/4a03a8db-f5d0-4dcc-b7d9-32b77640d70f)
 
 ## Setting up
+Go to "LuiSettings" script where you can change some initial settings
+
 ## Read [philosophy](https://github.com/Limekys/LimeUI/wiki/Philosophy)
 ## Create a [style](https://github.com/Limekys/LimeUI/wiki/Styles)
 ## Create and render UI
