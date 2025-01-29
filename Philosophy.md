@@ -26,10 +26,12 @@ To make the UI system as easy to configure and perceive as possible in GML langu
 - Separated logic and render
 
 ### In development:
+- Flexpanels implementation (already in source code)
 - RadioButton
 - TreeView
 - ColorPicker
 - ProgressRing
 - Draggable windows
+- VideoPlayer
 - Keyboard controls binding
 - Animations
