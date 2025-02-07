@@ -32,6 +32,7 @@ LuiBase();
 
 _Functions:_
 Getters:
+
 * get() - Get value of this element
 * getStyle() - Returns style struct of an element
 * getFirst() - Get first element in content array
@@ -39,6 +40,7 @@ Getters:
 * getContainer() - Get container element
 * getTopmostElement() - Returns topmost element on UI
 Setters:
+
 * set(value) - Set value of this element.
 * setName(string) - Set element unique identificator name (Used for get element from main ui container via getElement())
 * setTooltip(string) - Set popup text to element when mouse on it.
