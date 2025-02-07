@@ -40,21 +40,11 @@ You can define the style either in this object or in any other object, something
 
 Init style just for simple example:
 ```
-my_style = {
-	//Fonts
-	font_default : fDemo,
-	font_buttons : fDemo,
-	//Sprites
-	sprite_button : sUI_button,
-	//Colors
-	color_font : merge_colour(c_black, c_white, 0.2),
-	color_button : c_white,
-	color_hover : c_gray,
-	//Sounds
-	sound_click : sndBasicClick,
-	//Settings
-	padding : 16
-};
+my_style = new LuiStyle()
+	.setPadding(16)
+	.setFonts(fDemo, fDemo)
+	.setSprites(sUI_button, sUI_button)
+	.setSounds(sndBasicClick);
 ```
 
 ## Create and render UI
@@ -87,16 +77,17 @@ Since we have not specified any dimensions or position for the button, it will b
 * More info about how _addContent_ works you can find [HERE](https://github.com/Limekys/LimeUI/wiki/Adding-elements)
 
 We'll end up with something like this:
-![image](https://github.com/user-attachments/assets/3646a3f0-98e8-4252-ace5-195c58bb8d11)
+![image](https://github.com/user-attachments/assets/a00195c2-8beb-4491-b17b-229bad23217a)
 
 Let's add some text to it, size it and centre it.
 
 Let's modify our code like this:
 ```
-hello_button = new LuiButton( , , 128, 32, "btnHelloWorld", "Hello world!").setHalign(fa_center).setValign(fa_middle);
-game_ui.addContent(hello_button);
+hello_button = new LuiButton( , , 128, 32, "btnHelloWorld", "Hello world!");
+game_ui.centerContent().addContent(hello_button);
 ```
-We don't have to write the coordinates if we want to keep them automatic, instead of empty values the LUI_AUTO macro is substituted. If you find it very "annoying" you can write LUI_AUTO yourself. Next, we specified the size of the button 128 in width and 32 in height, we also specified the unique identifier of the element "btnHelloWorld" and the text on the button "Hello world!". We also specified the vertical and horizontal alignment of the element using chain functions.
+We don't have to write the coordinates if we want to keep them automatic, instead of empty values the LUI_AUTO macro is substituted. If you find it very "annoying" you can write LUI_AUTO yourself. Next, we specified the size of the button 128 in width and 32 in height, we also specified the unique identifier of the element "btnHelloWorld" and the text on the button "Hello world!".
+After that we added a chained function centerContent() for our main element game_ui, which adds centering settings for all elements inside it. We could also add it at the very beginning after creating the UI, we could write it at the very end after the addContent function, or we could write it as a separate line at the end of the code like: game_ui.centerContent(); In general, it doesn't matter where you do it, but I prefer it this way.
 
 We ended up with this:
-![image](https://github.com/user-attachments/assets/f3bba186-2dda-4d00-bd17-dc23e69a619e)
+![image](https://github.com/user-attachments/assets/aafb2904-6906-4ed5-80ab-29124fedf78c)
