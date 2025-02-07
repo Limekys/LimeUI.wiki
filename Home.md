@@ -77,7 +77,8 @@ Since we have not specified any dimensions or position for the button, it will b
 * More info about how _addContent_ works you can find [HERE](https://github.com/Limekys/LimeUI/wiki/Adding-elements)
 
 We'll end up with something like this:
-![image](https://github.com/user-attachments/assets/a00195c2-8beb-4491-b17b-229bad23217a)
+
+![image](https://github.com/user-attachments/assets/794fc6f2-cdf9-4eb6-a1fb-5278bc963235)
 
 Let's add some text to it, size it and centre it.
 
@@ -90,4 +91,5 @@ We don't have to write the coordinates if we want to keep them automatic, instea
 After that we added a chained function centerContent() for our main element game_ui, which adds centering settings for all elements inside it. We could also add it at the very beginning after creating the UI, we could write it at the very end after the addContent function, or we could write it as a separate line at the end of the code like: game_ui.centerContent(); In general, it doesn't matter where you do it, but I prefer it this way.
 
 We ended up with this:
-![image](https://github.com/user-attachments/assets/aafb2904-6906-4ed5-80ab-29124fedf78c)
+
+![image](https://github.com/user-attachments/assets/2c5fe3b8-7f8c-478a-976c-79931f86c233)
