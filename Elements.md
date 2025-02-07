@@ -32,7 +32,7 @@ LuiBase();
 
 _Functions:_
 
-//???//
+[All element methods](https://github.com/Limekys/LimeUI/wiki/Element-methods)
 
 _Example:_
 ```
