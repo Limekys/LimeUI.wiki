@@ -31,24 +31,32 @@ LuiBase();
 ```
 
 _Functions:_
-* setName(string) - Set element name. Used for get element from main ui container via getElement(string).
+Getters:
+* get() - Get value of this element
+* getStyle() - Returns style struct of an element
+* getFirst() - Get first element in content array
+* getLast() - Get last element in content array
+* getContainer() - Get container element
+* getTopmostElement() - Returns topmost element on UI
+Setters:
+* set(value) - Set value of this element.
+* setName(string) - Set element unique identificator name (Used for get element from main ui container via getElement())
+* setTooltip(string) - Set popup text to element when mouse on it.
+* setBinding(_source, _variable) - Binds the object/struct variable to the element value.
 * setFocus() - Set focus on an element.
+* setStyle(style) - Set style
+* setStyleChilds(style) - Set style for child elements
+* setCallback(callback_function) - Set callback function
+* setNeedToUpdateContent(update_parent) - Set flag to update content
+* setVisible(visible) - Set element visibility
+* setVisibilitySwitching(_allow) - Enable or disable visibility switching by function setVisible()
+* setRenderRegionOffset(_region) - Set offset region for render content
+* setMouseIgnore(_ignore) - Enables/Disables mouse ignore mode
+System:
 * removeFocus() - Remove focus from element.
 * activate() - Activate an element.
 * deactivate() - Deactivate an element.
-* setVivisble(visible) - Set element visibility.
-* setVisibilitySwitching(bool) - Enable or disable visibility switching by function setVisible().
-* ignoreMouseHover(ignore) - Sets the flag to ignore mouse hovering over an interactive element.
 * addContent(elements) - Add elements in this element.
-* get() - Get value of this element.
-* set(value) - Set value of this element.
-* setTooltip(string) - Set popup text to element when mouse on it.
-* setBinding(_source, _variable) - Binds the object/struct variable to the element value.
-* setHalign(halign) - Set horizontal element aligment (fa_left, fa_center, fa_right).
-* setValign(valign) - Set vertical element aligment (fa_top, fa_middle, fa_bottom).
-* setStyle(style_struct) - Set style to an element.
-* getStyle() - Returns style struct of an element.
-* setCallback() - Set callback function to an interactive element.
 * isInteracting() - Checks if there is any interaction with UI at the moment using mouse or keyboard.
 * isInteractingMouse() - Checks if there is any interaction with UI at the moment using mouse.
 * isInteractingKeyboard() - Checks if there is any interaction with UI at the moment using keyboard.
