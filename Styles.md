@@ -30,3 +30,7 @@ Ultimately you definitely need to tie the style to your UI:
 my_ui = new LuiMain();
 my_ui.setStyle(my_style);
 ```
+
+# Methods
+
+//???//
