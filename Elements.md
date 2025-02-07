@@ -270,6 +270,7 @@ LuiSprite([x], [y], [width], [height], [name], [sprite], [subimg], [color], [alp
 
 _Functions:_
 * setSprite(sprite) - Set sprite.
+* setColor(color) - Set blend color for sprite.
 
 _Example:_
 ```
@@ -290,7 +291,8 @@ LuiSpriteButton([x], [y], [width], [height], [name], [sprite], [subimg], [color]
 ```
 
 _Functions:_
-* setColorBlend(color) - Set blend color for sprite.
+* setSprite(sprite) - Set sprite.
+* setColor(color) - Set blend color for sprite.
 
 _Example:_
 ```
