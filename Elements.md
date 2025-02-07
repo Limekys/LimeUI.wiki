@@ -286,7 +286,7 @@ This item displays the specified sprite with certain settings but works like a b
 
 _Syntax:_
 ```
-LuiSpriteButton([x], [y], [width], [height], [name], sprite, [subimg], [color], [alpha], [maintain_aspect], [callback]);
+LuiSpriteButton([x], [y], [width], [height], [name], [sprite], [subimg], [color], [alpha], [maintain_aspect], [callback]);
 ```
 
 _Functions:_
