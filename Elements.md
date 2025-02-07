@@ -31,6 +31,7 @@ LuiBase();
 ```
 
 _Functions:_
+
 Getters:
 
 * get() - Get value of this element
@@ -39,6 +40,7 @@ Getters:
 * getLast() - Get last element in content array
 * getContainer() - Get container element
 * getTopmostElement() - Returns topmost element on UI
+
 Setters:
 
 * set(value) - Set value of this element.
@@ -54,7 +56,9 @@ Setters:
 * setVisibilitySwitching(_allow) - Enable or disable visibility switching by function setVisible()
 * setRenderRegionOffset(_region) - Set offset region for render content
 * setMouseIgnore(_ignore) - Enables/Disables mouse ignore mode
+
 System:
+
 * removeFocus() - Remove focus from element.
 * activate() - Activate an element.
 * deactivate() - Deactivate an element.
