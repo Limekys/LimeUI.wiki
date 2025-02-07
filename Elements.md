@@ -265,7 +265,7 @@ This item displays the specified sprite with certain settings.
 
 _Syntax:_
 ```
-LuiSprite([x], [y], [width], [height], [name], sprite, [subimg], [color], [alpha], [maintain_aspect]);
+LuiSprite([x], [y], [width], [height], [name], [sprite], [subimg], [color], [alpha], [maintain_aspect]);
 ```
 
 _Functions:_
