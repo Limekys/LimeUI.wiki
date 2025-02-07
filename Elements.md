@@ -223,7 +223,7 @@ demo_loading = new LuiProgressBar( , , , , , 0, 100, true, 0, 1);
 # LuiScrollPanel
 _Description:_
 
-Visually visible panel, but with the ability to scroll down/up.
+Visually visible panel, but with the ability to scroll down/up content.
 
 _Syntax:_
 ```
