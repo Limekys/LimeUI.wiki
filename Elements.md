@@ -386,7 +386,5 @@ _Example:_
 new LuiTextbox( , , , , , , "login", false, , function () {
     oDemo.demo_login = get();
 });
-new LuiTextbox( , , , , , , "password", true, , function () {
-    oDemo.demo_password = get();
-})
+new LuiTextbox( , , , , , , "password", true).setBinding(oDemo, "demo_password");
 ```
