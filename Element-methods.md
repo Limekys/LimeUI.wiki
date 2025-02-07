@@ -1,6 +1,6 @@
 //???//
 
-Getters:
+#Getters:
 
 * get() - Get value of this element
 * getStyle() - Returns style struct of an element
@@ -9,7 +9,7 @@ Getters:
 * getContainer() - Get container element
 * getTopmostElement() - Returns topmost element on UI
 
-Setters:
+#Setters:
 
 * set(value) - Set value of this element.
 * setName(string) - Set element unique identificator name (Used for get element from main ui container via getElement())
@@ -25,7 +25,7 @@ Setters:
 * setRenderRegionOffset(_region) - Set offset region for render content
 * setMouseIgnore(_ignore) - Enables/Disables mouse ignore mode
 
-System:
+#System:
 
 * removeFocus() - Remove focus from element.
 * activate() - Activate an element.
