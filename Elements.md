@@ -181,7 +181,7 @@ panel_menu = new LuiPanel( , , , , "panelMainMenu");
 # LuiProgressBar
 _Description:_
 
-A progress bar/loading/filling anything.
+A progress bar for display loading/filling anything
 
 _Syntax:_
 ```
@@ -194,6 +194,24 @@ _Functions:_
 _Example:_
 ```
 demo_loading = new LuiProgressBar( , , , , , 0, 100, true, 0, 1);
+```
+
+# LuiProgressRing
+_Description:_
+
+A progress ring for display loading/filling anything
+
+_Syntax:_
+```
+LuiProgressRing([x], [y], [width], [height], [name], [value_min], [value_max], [show_value], [value], [rounding]);
+```
+
+_Functions:_
+* setRounding(value) - Sets the rounding rule for the value (0 - no rounding, 0.1 - round to tenths...).
+
+_Example:_
+```
+demo_loading = new LuiProgressRing( , , , , , 0, 100, true, 65, 1);
 ```
 
 # LuiScrollPanel
