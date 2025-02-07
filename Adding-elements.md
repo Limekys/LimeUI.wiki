@@ -49,7 +49,7 @@ game_ui.addContent([
 	])
 ]);
 ```
-![image](https://github.com/user-attachments/assets/623a1310-fdae-4894-8b1e-988465092c93)
+![image](https://github.com/user-attachments/assets/8cff41cc-4b8f-4391-8d4c-b997220b097b)
 
 We put our buttons in the helper element which sorts elements in a row and the last element was not an element as usual but an array of numbers **[0.3, 0.6, 0.1]** with specified ratios **30%, 60% and 10%**. After that our buttons started ignoring their specified or automatic size and instead took the width to the specified ratio.
 
