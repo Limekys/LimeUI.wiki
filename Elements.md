@@ -115,6 +115,68 @@ _Example:_
 menu_container = new LuiContainer();
 ```
 
+# LuiFlexRow
+_Description:_
+
+An empty, invisible container with **no padding on the sides** for elements with **row** stacking
+
+_Syntax:_
+```
+LuiFlexRow([x], [y], [width], [height], [name]);
+```
+
+_Functions:_
+* none
+
+_Example:_
+```
+new LuiFlexRow().addContent([
+    checkbox_element, text_element
+]),
+```
+
+# LuiFlexColumn
+_Description:_
+
+An empty, invisible container with **no padding on the sides** for elements with **column** stacking
+
+_Syntax:_
+```
+LuiFlexColumn([x], [y], [width], [height], [name]);
+```
+
+_Functions:_
+* none
+
+_Example:_
+```
+new LuiFlexColumn().addContent([
+    first_element,
+    second_element
+]),
+```
+
+# LuiAbsContainer
+_Description:_
+
+An empty, invisible container **with absolute position** on the screen for elements
+
+_Syntax:_
+```
+LuiAbsContainer([x], [y], [width], [height], [name]);
+```
+
+_Functions:_
+* none
+
+_Example:_
+```
+new LuiAbsContainer().addContent([
+    first_element,
+    second_element
+]),
+```
+
 # LuiDropDown
 _Description:_
 
