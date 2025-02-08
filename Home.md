@@ -17,15 +17,12 @@ If you already have LimeUI older version Game Maker ask you what to do with exis
 
 ![2025_01_17_19_21_GameMaker_80q1nkk9y3](https://github.com/user-attachments/assets/4a03a8db-f5d0-4dcc-b7d9-32b77640d70f)
 
-## Setting up
-Go to "LuiSettings" script where you can change some initial settings.
+## ⚡ Quick start
 
 Prepare your object for UI. Its can be your main controller object or separated object just for UI like you want...
 
-Next we need the following object events: "Create", "Step", "Draw GUI" and "Clean UP".
-
-## Create a [style](https://github.com/Limekys/LimeUI/wiki/Styles)
-You can define the style either in this object or in any other object, something like "objInitialisation" if you have one, the main thing is that the style should be defined before creating your interface.
+### Create a style
+You can define the [style](https://github.com/Limekys/LimeUI/wiki/Styles) either in this object or in any other object, something like "objInitialisation" if you have one, the main thing is that the style should be defined before creating your interface.
 
 Init style just for simple example:
 ```
@@ -36,7 +33,7 @@ my_style = new LuiStyle()
 	.setSounds(sndBasicClick);
 ```
 
-## Create and render UI
+### Create and render UI
 In **Create** event init main UI element and set style for it:
 ```
 game_ui = new LuiMain().setStyle(my_style);
@@ -55,7 +52,7 @@ game_ui.destroy();
 ```
 Now your UI is ready, but if you run the game, you won't see anything because we haven't added any elements on it!
 
-## Create first element
+### Create first element
 To add your first element go to **Create** event and create [button element](https://github.com/Limekys/LimeUI/wiki/Elements#luibutton) and add it to game_ui:
 ```
 hello_button = new LuiButton();
