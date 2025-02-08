@@ -1,4 +1,4 @@
-If you see //???// somewhere in the article or code, it means I haven't finalised that place yet.
+> If you see //???// somewhere in the article or code, it means I haven't finalised that place yet.
 
 # 🚀 Where to start?
 
