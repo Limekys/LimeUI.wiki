@@ -80,7 +80,7 @@ We ended up with this:
 
 ![image](https://github.com/user-attachments/assets/2c5fe3b8-7f8c-478a-976c-79931f86c233)
 
-## Useful stuff
+## ⭐ Useful stuff
 1. [Official Game Maker documentation about flexbox panels](https://manual.gamemaker.io/monthly/en/#t=GameMaker_Language%2FGML_Reference%2FFlex_Panels%2FFlex_Panels.htm)
 2. [Yoga official site](https://www.yogalayout.dev/)
 3. [Cool instrument for understanding how flexbox is working](https://flexboxlabs.netlify.app/)
