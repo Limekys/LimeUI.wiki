@@ -79,3 +79,6 @@ After that we added a chained function centerContent() for our main element game
 We ended up with this:
 
 ![image](https://github.com/user-attachments/assets/2c5fe3b8-7f8c-478a-976c-79931f86c233)
+
+## Useful stuff
+[Cool instrument for understanding how flexbox is working](https://flexboxlabs.netlify.app/)
