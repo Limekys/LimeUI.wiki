@@ -57,6 +57,7 @@ _Example:_
 ```
 var _block_area = new LuiBlockArea(0, 0, display_get_gui_width(), display_get_gui_height(), "block_area");
 _block_area.setColor(c_red).setAlpha(0.25);
+_block_area.setPositionType(flexpanel_position_type.absolute);
 ```
 
 # LuiButton
