@@ -5,19 +5,9 @@ _Description:_
 
 The basic constructor of all elements, which contains all the basic functions and logic of each element.
 
-_Syntax:_
-```
-LuiBase();
-```
-
 _Functions:_
 
 [All element methods](https://github.com/Limekys/LimeUI/wiki/Element-methods)
-
-_Example:_
-```
-base_element = new LuiBase();
-```
 
 # LuiMain
 _Description:_
