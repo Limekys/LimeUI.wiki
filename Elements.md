@@ -91,7 +91,7 @@ checkbox_fullscreen = new LuiCheckbox(, , 48, 48, "checkboxFullscreen", false);
 # LuiContainer
 _Description:_
 
-An empty, invisible container for elements.
+An empty, invisible container for elements **with padding on the sides** for elements with **column** stacking
 
 _Syntax:_
 ```
@@ -278,9 +278,7 @@ LuiScrollPanel([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
-* setSurfaceOffset(array:[left,right,top,bottom]) - Set surface offset.
 * cleanScrollPanel() - Clean surface panel from elements.
-* rearrangeElements() - Rearrange all elements in scroll panel.
 
 _Example:_
 ```
