@@ -282,10 +282,46 @@ Enables/Disables mouse ignore mode
 
 # System
 
-* addContent(elements) - Added elements into container of these element
-* centerContent - Centers the content. Calls setFlexJustifyContent and setFlexAlignItems with centering
-* removeFocus() - Remove focus from element
-* activate() - Activate an element
-* deactivate() - Deactivate an element
-* destroy() - Destroys self and all nested elements
-* destroyContent() - Destroys all nested elements
+## addContent
+Added elements into container of these element  
+- **Arguments:**  
+  - `elements` (`any` or `array`) - The element(s) to add (single element or array of elements)  
+  - `_custom_padding` (`real`) - Custom padding value (default: LUI_AUTO)  
+- **Returns:** `self` - The element itself for chaining  
+- **Example:** element.addContent([childElement1, childElement2])  
+
+## centerContent
+Centers the content. Calls setFlexJustifyContent and setFlexAlignItems with centering  
+- **Arguments:** -  
+- **Returns:** `self` - The element itself for chaining  
+- **Example:** element.centerContent()  
+
+## removeFocus
+Remove focus from element  
+- **Arguments:** -  
+- **Returns:** `self` - The element itself for chaining  
+- **Example:** element.removeFocus()  
+
+## activate
+Activate an element  
+- **Arguments:** -  
+- **Returns:** `self` - The element itself for chaining  
+- **Example:** element.activate()  
+
+## deactivate
+Deactivate an element  
+- **Arguments:** -  
+- **Returns:** `self` - The element itself for chaining  
+- **Example:** element.deactivate()  
+
+## destroy
+Destroys self and all nested elements  
+- **Arguments:** -  
+- **Returns:** - - No return value  
+- **Example:** element.destroy()  
+
+## destroyContent
+Destroys all nested elements  
+- **Arguments:** -  
+- **Returns:** - - No return value  
+- **Example:** element.destroyContent()  
