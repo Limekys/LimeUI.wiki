@@ -2,7 +2,7 @@ At the moment LimeUI is designed so that each element has a method addContent. I
 
 ***
 
-## Basic
+# Basic
 For example, to add 1 element to the screen, let it be an ordinary button, we just need to call the addContent method of the element you need and write it as a parameter of this method:
 ```
 game_ui.addContent(hello_button);
@@ -29,7 +29,7 @@ game_ui.addContent([
 
 ***
 
-## Chain method
+# Chain method
 The main feature of the LimeUI system is the ability to add elements in a chain, not just separately. Here is an example of adding elements to a chain:
 ```
 game_ui.addContent([
@@ -46,7 +46,7 @@ game_ui.addContent([
 
 ***
 
-## Width ratio
+# Width ratio
 We also have the ability to place multiple elements using the width ratio. To do this, the last element in the array should be an array of ratio numbers from 0 to 1. For example:
 ```
 game_ui.addContent([
@@ -61,7 +61,7 @@ We put our buttons in the helper element which sorts elements in a row and the l
 
 ***
 
-## Useful notes
+# Useful notes
 I would also like to note that let's say that all elements have a width of 128 pixels. This is what happens if all elements have a specified width, but the total width of the container is wider:
 
 ```
@@ -96,5 +96,5 @@ game_ui.addContent([
 
 ***
 
-## Conclusion
+# Conclusion
 In conclusion, I can say that you can combine all of the above variants to add elements to your UI!
