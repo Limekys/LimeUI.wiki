@@ -12,23 +12,18 @@ Returns style struct of an element
 
 ## getFirst
 Get first element in content array  
-- **Returns:** `any` - The first element in the content array  
+- **Returns:** `struct` - The first element in the content array  
 - **Example:** element.getFirst()  
 
 ## getLast
 Get last element in content array  
-- **Returns:** `any` - The last element in the content array  
+- **Returns:** `struct` - The last element in the content array  
 - **Example:** element.getLast()  
 
 ## getContainer
 Get container element  
-- **Returns:** `any` - The container element holding this element  
+- **Returns:** `struct` - The container element holding this element  
 - **Example:** element.getContainer()  
-
-## getTopmostElement
-Returns topmost element on UI  
-- **Returns:** `any` - The topmost element in the UI hierarchy  
-- **Example:** element.getTopmostElement()  
 
 # Setters
 
