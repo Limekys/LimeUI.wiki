@@ -32,7 +32,7 @@ game_ui = new LuiMain().setStyle(demo2_style);
 # LuiBlockArea
 _Description:_
 
-Black transparent area. Use to darken an area or the whole screen, e.g. for a pop-up message. Now used in [showLuiMessage](https://github.com/Limekys/LimeUI/wiki/Functions#showluimessage)
+Colored and may be transparent rectangle area. Use to colored an area or the whole screen, e.g. for a pop-up message. Now used in [showLuiMessage](https://github.com/Limekys/LimeUI/wiki/Functions#showluimessage)
 
 _Syntax:_
 ```
