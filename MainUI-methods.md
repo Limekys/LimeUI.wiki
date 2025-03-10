@@ -1,6 +1,6 @@
 # Main
-* update() - Updating all elements
-* render() - Drawing all elements
+* update() - All logic of UI (Should be placed in Step event)
+* render() - Draw UI (Should be placed in Draw GUI event)
 * renderDebug() - Drawing debug info of an element and its children.
 
 # Checkers
