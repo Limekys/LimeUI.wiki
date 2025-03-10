@@ -20,9 +20,8 @@ LuiMain();
 ```
 
 _Functions:_
-* update() - All logic of UI (Should be placed in _**Step**_ event)
-* render() - Draw UI (Should be placed in _**Draw GUI**_ event)
-* getElement(name) - Get element by its name
+
+[All main ui methods](https://github.com/Limekys/LimeUI/wiki/Main-UI-methods)
 
 _Example:_
 ```
