@@ -81,7 +81,7 @@ LuiCheckbox([x], [y], [width], [height], [name], [value], [callback]);
 ```
 
 _Functions:_
-* setPinMargin(value) - Set pin margin in checkbox. //???//Add here screenshot with description//???//
+* none
 
 _Example:_
 ```
