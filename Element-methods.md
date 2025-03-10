@@ -1,29 +1,34 @@
 # Getters
 
-## get()
+## get
 Get value of this element  
 - **Returns:** `any` - The value stored in the element  
-- **Example:** -  
+- **Example:** element.get()  
 
-## getStyle()
+## getStyle
 Returns style struct of an element  
 - **Returns:** `struct` - The style structure of the element  
-- **Example:** -  
+- **Example:** element.getStyle()  
 
-## getFirst()
+## getFirst
 Get first element in content array  
-- **Returns:** `struct` - The first element in the content array  
-- **Example:** -  
+- **Returns:** `any` - The first element in the content array  
+- **Example:** element.getFirst()  
 
-## getLast()
+## getLast
 Get last element in content array  
-- **Returns:** `struct` - The last element in the content array  
-- **Example:** -  
+- **Returns:** `any` - The last element in the content array  
+- **Example:** element.getLast()  
 
-## getContainer()
+## getContainer
 Get container element  
-- **Returns:** `struct` - The container element holding this element  
-- **Example:** -  
+- **Returns:** `any` - The container element holding this element  
+- **Example:** element.getContainer()  
+
+## getTopmostElement
+Returns topmost element on UI  
+- **Returns:** `any` - The topmost element in the UI hierarchy  
+- **Example:** element.getTopmostElement()  
 
 # Setters
 
