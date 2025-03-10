@@ -1,11 +1,29 @@
 # Getters
 
-* get() - Get value of this element
-* getStyle() - Returns style struct of an element
-* getFirst() - Get first element in content array
-* getLast() - Get last element in content array
-* getContainer() - Get container element
-* getTopmostElement() - Returns topmost element on UI
+## get()
+Get value of this element  
+- **Returns:** `any` - The value stored in the element  
+- **Example:** -  
+
+## getStyle()
+Returns style struct of an element  
+- **Returns:** `struct` - The style structure of the element  
+- **Example:** -  
+
+## getFirst()
+Get first element in content array  
+- **Returns:** `struct` - The first element in the content array  
+- **Example:** -  
+
+## getLast()
+Get last element in content array  
+- **Returns:** `struct` - The last element in the content array  
+- **Example:** -  
+
+## getContainer()
+Get container element  
+- **Returns:** `struct` - The container element holding this element  
+- **Example:** -  
 
 # Setters
 
