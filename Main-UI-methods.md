@@ -29,6 +29,6 @@ Return true if we interacting with UI at the moment with keyboard
 
 ## getElement
 Get element by name  
-- **Arguments:** - `string`
+- **Arguments:** - `_name`(`string`)
 - **Returns:** `any` - The element with the specified name, or undefined if not found  
 - **Example:** main_ui.getElement("btnExit")  
