@@ -28,14 +28,14 @@ _Example:_
 game_ui = new LuiMain().setStyle(demo2_style);
 ```
 
-# LuiBlockArea
+# LuiBox
 _Description:_
 
-Colored and may be transparent rectangle area. Use to colored an area or the whole screen, e.g. for a pop-up message. Now used in [showLuiMessage](https://github.com/Limekys/LimeUI/wiki/Functions#showluimessage)
+Colored and may be transparent rectangle area. Use to colored an area or the whole screen, e.g. for a pop-up message. Now used in [luiShowMessage](https://github.com/Limekys/LimeUI/wiki/Functions#luiShowMessage)
 
 _Syntax:_
 ```
-LuiBlockArea([x], [y], [width], [height], [name]);
+LuiBox([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
@@ -44,7 +44,7 @@ _Functions:_
 
 _Example:_
 ```
-var _block_area = new LuiBlockArea(0, 0, display_get_gui_width(), display_get_gui_height(), "block_area");
+var _block_area = new LuiBox(0, 0, display_get_gui_width(), display_get_gui_height(), "block_area");
 _block_area.setColor(c_red).setAlpha(0.25);
 _block_area.setPositionType(flexpanel_position_type.absolute);
 ```
@@ -80,7 +80,7 @@ LuiCheckbox([x], [y], [width], [height], [name], [value], [callback]);
 ```
 
 _Functions:_
-* none
+* setText(_text) - Set display text of checkbox (render right of checkbox).
 
 _Example:_
 ```
@@ -105,14 +105,14 @@ _Example:_
 menu_container = new LuiContainer();
 ```
 
-# LuiFlexRow
+# LuiRow
 _Description:_
 
 An empty, invisible container with **no padding on the sides** for elements with **row** stacking
 
 _Syntax:_
 ```
-LuiFlexRow([x], [y], [width], [height], [name]);
+LuiRow([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
@@ -120,19 +120,19 @@ _Functions:_
 
 _Example:_
 ```
-new LuiFlexRow().addContent([
+new LuiRow().addContent([
     checkbox_element, text_element
 ]),
 ```
 
-# LuiFlexColumn
+# LuiColumn
 _Description:_
 
 An empty, invisible container with **no padding on the sides** for elements with **column** stacking
 
 _Syntax:_
 ```
-LuiFlexColumn([x], [y], [width], [height], [name]);
+LuiColumn([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
@@ -140,20 +140,20 @@ _Functions:_
 
 _Example:_
 ```
-new LuiFlexColumn().addContent([
+new LuiColumn().addContent([
     first_element,
     second_element
 ]),
 ```
 
-# LuiAbsContainer
+# LuiAbsoluteContainer
 _Description:_
 
 An empty, invisible container **with absolute position** on the screen for elements
 
 _Syntax:_
 ```
-LuiAbsContainer([x], [y], [width], [height], [name]);
+LuiAbsoluteContainer([x], [y], [width], [height], [name]);
 ```
 
 _Functions:_
@@ -161,38 +161,38 @@ _Functions:_
 
 _Example:_
 ```
-new LuiAbsContainer().addContent([
+new LuiAbsoluteContainer().addContent([
     first_element,
     second_element
 ]),
 ```
 
-# LuiDropDown
+# LuiComboBox
 _Description:_
 
 Drop-down list.
 
 _Syntax:_
 ```
-LuiDropDown([x], [y], [width], [height], [name], [hint], [callback]);
+LuiComboBox([x], [y], [width], [height], [name], [hint], [callback]);
 ```
 
 _Functions:_
-* addItems(items) - Add [LuiDropDownItem](https://github.com/Limekys/LimeUI/wiki/Elements#luidropdownitem)'s
+* addItems(items) - Add [LuiComboBoxItem](https://github.com/Limekys/LimeUI/wiki/Elements#LuiComboBoxitem)'s
 
 _Example:_
 ```
-dropdown_menu = new LuiDropDown( , , , , , "Select theme...").set("Dark").setTooltip("Change UI theme");
+dropdown_menu = new LuiComboBox( , , , , , "Select theme...").set("Dark").setTooltip("Change UI theme");
 ```
 
-# LuiDropDownItem
+# LuiComboBoxItem
 _Description:_
 
-An element for a drop-down list. Used for [LuiDropDown](https://github.com/Limekys/LimeUI/wiki/Elements#luidropdown) _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
+An element for a drop-down list. Used for [LuiComboBox](https://github.com/Limekys/LimeUI/wiki/Elements#LuiComboBox) _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
 
 _Syntax:_
 ```
-LuiDropDownItem([name], [text], [callback])
+LuiComboBoxItem([name], [text], [callback])
 ```
 
 _Functions:_
@@ -200,13 +200,13 @@ _Functions:_
 
 _Example:_
 ```
-drop_item1 = new LuiDropDownItem( , "Dark", function() {
+drop_item1 = new LuiComboBoxItem( , "Dark", function() {
 	with(oDemo) { my_ui.setStyle(demo_style_dark) }
 });
-drop_item2 = new LuiDropDownItem( , "Light", function() {
+drop_item2 = new LuiComboBoxItem( , "Light", function() {
 	with(oDemo) { my_ui.setStyle(demo_style_light) }
 });
-drop_item3 = new LuiDropDownItem( , "Modern", function() { 
+drop_item3 = new LuiComboBoxItem( , "Modern", function() { 
 	with(oDemo) { my_ui.setStyle(demo_style_modern) }
 });
 dropdown_menu.addItems([drop_item1, drop_item2, drop_item3]);
@@ -302,14 +302,14 @@ _Example:_
 slider_music = new LuiSlider(, , , , "sliderMusic", 0, 100, 75, 1);
 ```
 
-# LuiSprite
+# LuiImage
 _Description:_
 
 This item displays the specified sprite with certain settings.
 
 _Syntax:_
 ```
-LuiSprite([x], [y], [width], [height], [name], [sprite], [subimg], [color], [alpha], [maintain_aspect]);
+LuiImage([x], [y], [width], [height], [name], [sprite], [subimg], [color], [alpha], [maintain_aspect]);
 ```
 
 _Functions:_
@@ -318,20 +318,20 @@ _Functions:_
 
 _Example:_
 ```
-sprite_car_1 = new LuiSprite( , , , 256, , sCar);
-sprite_car_2 = new LuiSprite( , , , 256, , sCar, , , , false);
-sprite_car_3 = new LuiSprite( , , , 256, , sCarFlip);
-sprite_car_4 = new LuiSprite( , , , 256, , sCarFlip, , , , false);
+sprite_car_1 = new LuiImage( , , , 256, , sCar);
+sprite_car_2 = new LuiImage( , , , 256, , sCar, , , , false);
+sprite_car_3 = new LuiImage( , , , 256, , sCarFlip);
+sprite_car_4 = new LuiImage( , , , 256, , sCarFlip, , , , false);
 ```
 
-# LuiSpriteButton
+# LuiImageButton
 _Description:_
 
 This item displays the specified sprite with certain settings but works like a button.
 
 _Syntax:_
 ```
-LuiSpriteButton([x], [y], [width], [height], [name], [sprite], [subimg], [color], [alpha], [maintain_aspect], [callback]);
+LuiImageButton([x], [y], [width], [height], [name], [sprite], [subimg], [color], [alpha], [maintain_aspect], [callback]);
 ```
 
 _Functions:_
@@ -340,19 +340,19 @@ _Functions:_
 
 _Example:_
 ```
-sprite_youtube = new LuiSpriteButton(, , , 64, , sYoutube_64px, , , , , function() {
+sprite_youtube = new LuiImageButton(, , , 64, , sYoutube_64px, , , , , function() {
     url_open("https://www.youtube.com/@Limekys")
 });
 ```
 
-# LuiTabGroup
+# LuiTabs
 _Description:_
 
 Panel with tabs.
 
 _Syntax:_
 ```
-LuiTabGroup([x], [y], [width], [height], [name], [tab_height]);
+LuiTabs([x], [y], [width], [height], [name], [tab_height]);
 ```
 
 _Functions:_
@@ -361,13 +361,13 @@ _Functions:_
 
 _Example:_
 ```
-tab_group = new LuiTabGroup( , , 550, 332, "LuiTabGroup", 46);
+tab_group = new LuiTabs( , , 550, 332, "LuiTabs", 46);
 ```
 
 # LuiTab
 _Description:_
 
-Tab, used for [LuiTabGroup](https://github.com/Limekys/LimeUI/wiki/Elements#luitabgroup). _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
+Tab, used for [LuiTabs](https://github.com/Limekys/LimeUI/wiki/Elements#LuiTabs). _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
 
 _Syntax:_
 ```
@@ -412,14 +412,14 @@ text_video = new LuiText(100, 200, 256, 32, "textVideo", "Video");
 text_video.setTextHalign(fa_right).setTextValign(fa_bottom);
 ```
 
-# LuiTextbox
+# LuiInput
 _Description:_
 
 A field for entering text.
 
 _Syntax:_
 ```
-LuiTextbox([x], [y], [width], [height], [name], [start_text], [hint], [is_password], [max_length], [callback]);
+LuiInput([x], [y], [width], [height], [name], [start_text], [hint], [is_password], [max_length], [callback]);
 ```
 
 _Functions:_
@@ -427,8 +427,29 @@ _Functions:_
 
 _Example:_
 ```
-new LuiTextbox( , , , , , , "login", false, , function () {
+new LuiInput( , , , , , , "login", false, , function () {
     oDemo.demo_login = get();
 });
-new LuiTextbox( , , , , , , "password", true, 32).setBinding(oDemo, "demo_password");
+new LuiInput( , , , , , , "password", true, 32).setBinding(oDemo, "demo_password");
+```
+
+# LuiWindow
+_Description:_
+
+A draggable window with a header, similar to Windows windows.
+
+_Syntax:_
+```
+LuiWindow([x], [y], [width], [height], [name], [title]);
+```
+
+_Functions:_
+* none
+
+_Example:_
+```
+new LuiInput( , , , , , , "login", false, , function () {
+    oDemo.demo_login = get();
+});
+new LuiInput( , , , , , , "password", true, 32).setBinding(oDemo, "demo_password");
 ```
