@@ -15,3 +15,41 @@ luiShowMessage(oDemo.my_ui, 360, 140, "Login: " + oDemo.demo_login + "\n" + "Pas
 
 _Screenshots:_
 ![image](https://github.com/user-attachments/assets/c95b5a4b-92f5-4853-b326-20056fea8b5d)
+
+
+# luiRescale
+_Description:_
+
+Check and rescale UI size
+
+_Syntax:_
+```
+luiRescale(ui, width, height);
+```
+
+_Example:_
+```
+luiRescale(my_ui, display_get_gui_width(), display_get_gui_height());
+```
+
+
+# luiNextDebugMode
+_Description:_
+
+Turn on next debug mode
+
+_Syntax:_
+```
+luiNextDebugMode();
+```
+
+
+# luiToggleDebugGrid
+_Description:_
+
+Toggle debug grid
+
+_Syntax:_
+```
+luiToggleDebugGrid();
+```
