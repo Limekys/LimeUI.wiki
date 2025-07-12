@@ -80,7 +80,7 @@ LuiCheckbox([x], [y], [width], [height], [name], [value], [callback]);
 ```
 
 _Functions:_
-* setText(_text) - Set display text of checkbox (render right of checkbox).
+* setText(_text) - Set display text (render right of element).
 
 _Example:_
 ```
@@ -433,6 +433,43 @@ new LuiInput( , , , , , , "login", false, , function () {
 new LuiInput( , , , , , , "password", true, 32).setBinding(oDemo, "demo_password");
 ```
 
+# LuiToggleButton
+_Description:_
+
+Works like checkbox or switch, lights with accent color when value true.
+
+_Syntax:_
+```
+LuiToggleButton([x], [y], [width], [height], [name], [value], [text], [callback]);
+```
+
+_Functions:_
+* setColor(color) - Set custom button color.
+* setIcon(sprite, scale) - Set icon sprite.
+
+_Example:_
+```
+new LuiToggleButton(, , , , , , "ToggleButton");
+```
+
+# LuiToggleSwitch
+_Description:_
+
+A switch in the form of a small slider that can be in the on and off position.
+
+_Syntax:_
+```
+LuiToggleSwitch([x], [y], [width], [height], [name], [value], [text], [callback]);
+```
+
+_Functions:_
+* setText(_text) - Set display text (render right of element).
+
+_Example:_
+```
+new LuiToggleSwitch(, , 64).setBinding(oDemo, "demo_loading_state")
+```
+
 # LuiWindow
 _Description:_
 
@@ -448,8 +485,16 @@ _Functions:_
 
 _Example:_
 ```
-new LuiInput( , , , , , , "login", false, , function () {
-    oDemo.demo_login = get();
-});
-new LuiInput( , , , , , , "password", true, 32).setBinding(oDemo, "demo_password");
+new LuiWindow(100, 500, 300, 300, , "Secret database").centerContent().addContent([
+	new LuiImage(, , 64, 64, , sIconKey),
+	new LuiRow().addContent([
+		new LuiInput(, , , , , "", "login")
+	]),
+	new LuiRow().addContent([
+		new LuiInput(, , , , , "", "password", true)
+	]),
+	new LuiButton(, , 150, 32, , "Login", function() {
+		luiShowMessage(oDemo.my_ui, , , "Wrong password!", "OK!");
+	})
+])
 ```
