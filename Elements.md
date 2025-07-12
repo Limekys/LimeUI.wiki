@@ -453,6 +453,8 @@ new LuiToggleButton(, , , , , , "ToggleButton");
 ```
 
 # LuiToggleSwitch
+<img width="207" height="63" alt="2025_07_13_02_08_Runner_bHRZNdPkih" src="https://github.com/user-attachments/assets/c05db3cb-6f67-49fb-bc52-8859dc05aeac" />
+
 _Description:_
 
 A switch in the form of a small slider that can be in the on and off position.
