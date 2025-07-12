@@ -50,6 +50,8 @@ _block_area.setPositionType(flexpanel_position_type.absolute);
 ```
 
 # LuiButton
+<img width="429" height="64" alt="2025_07_13_02_09_Runner_KlrtWHOUnI" src="https://github.com/user-attachments/assets/79a92553-1c62-4789-91fd-75a7aee8ff8a" />
+
 _Description:_
 
 It's just a button.
@@ -70,6 +72,8 @@ btn_exit.setColor(c_red).setIcon(sprExitIcon);
 ```
 
 # LuiCheckbox
+<img width="148" height="60" alt="2025_07_13_02_10_Runner_fYW3VGp3yv" src="https://github.com/user-attachments/assets/9f54d000-b650-4d3a-8f35-d04c47a9875b" />
+
 _Description:_
 
 A button with a boolean value, either marked or unmarked.
@@ -168,6 +172,8 @@ new LuiAbsoluteContainer().addContent([
 ```
 
 # LuiComboBox
+<img width="314" height="202" alt="2025_07_13_02_11_Runner_jZGiyfBKre" src="https://github.com/user-attachments/assets/15bffe75-c2f9-4cfe-b912-5575fe63dfe5" />
+
 _Description:_
 
 Drop-down list.
@@ -213,6 +219,8 @@ dropdown_menu.addItems([drop_item1, drop_item2, drop_item3]);
 ```
 
 # LuiPanel
+<img width="285" height="280" alt="2025_07_13_02_13_Runner_SWZ0SDSmiI" src="https://github.com/user-attachments/assets/52a76103-3706-4245-bd4a-111cdd6bcda5" />
+
 _Description:_
 
 A visually visible container for placing elements in it.
@@ -231,6 +239,8 @@ panel_menu = new LuiPanel( , , , , "panelMainMenu");
 ```
 
 # LuiProgressBar
+<img width="371" height="53" alt="2025_07_13_02_14_Runner_fdpdyWuNTf" src="https://github.com/user-attachments/assets/c93fbc7b-84c6-4b12-b248-b11146bd7da9" />
+
 _Description:_
 
 A progress bar for display loading/filling anything
@@ -249,6 +259,8 @@ demo_loading = new LuiProgressBar( , , , , , 0, 100, true, 0, 1);
 ```
 
 # LuiProgressRing
+<img width="129" height="118" alt="2025_07_13_02_14_Runner_Qy6MhgdJwN" src="https://github.com/user-attachments/assets/da523f8b-d31c-447d-b8a2-593acfa0e903" />
+
 _Description:_
 
 A progress ring for display loading/filling anything
@@ -267,6 +279,8 @@ demo_loading = new LuiProgressRing( , , , , , 0, 100, true, 65, 1);
 ```
 
 # LuiScrollPanel
+<img width="276" height="243" alt="2025_07_13_02_15_Runner_S9cdODClu4" src="https://github.com/user-attachments/assets/d1a6966d-44c1-44df-b082-db8e8d872bc7" />
+
 _Description:_
 
 Visually visible panel, but with the ability to scroll down/up content.
@@ -285,6 +299,8 @@ scroll_panel = new LuiScrollPanel();
 ```
 
 # LuiSlider
+<img width="302" height="56" alt="2025_07_13_02_15_Runner_cmECE0jwQJ" src="https://github.com/user-attachments/assets/5f837730-b2d1-4cea-873d-50a99ce4973f" />
+
 _Description:_
 
 Slider with a limited value from and to, e.g. to change the volume.
@@ -303,6 +319,8 @@ slider_music = new LuiSlider(, , , , "sliderMusic", 0, 100, 75, 1);
 ```
 
 # LuiImage
+<img width="544" height="297" alt="2025_07_13_02_16_Runner_apzgMuCHF3" src="https://github.com/user-attachments/assets/ff160a85-8467-47c4-aebe-3fb5b492bff1" />
+
 _Description:_
 
 This item displays the specified sprite with certain settings.
@@ -346,6 +364,8 @@ sprite_youtube = new LuiImageButton(, , , 64, , sYoutube_64px, , , , , function(
 ```
 
 # LuiTabs
+<img width="570" height="74" alt="2025_07_13_02_16_Runner_KQaMctJB5k" src="https://github.com/user-attachments/assets/c0996c87-331f-4a9c-9dd0-5c6a1fcfc239" />
+
 _Description:_
 
 Panel with tabs.
@@ -365,6 +385,8 @@ tab_group = new LuiTabs( , , 550, 332, "LuiTabs", 46);
 ```
 
 # LuiTab
+<img width="161" height="74" alt="image" src="https://github.com/user-attachments/assets/8eef3313-05b9-4260-a82c-47c481281385" />
+
 _Description:_
 
 Tab, used for [LuiTabs](https://github.com/Limekys/LimeUI/wiki/Elements#LuiTabs). _**This element doesn't have the usual five arguments at the beginning like the other elements!**_
@@ -391,6 +413,8 @@ tab_group.addTabs([tab_panels, tab_search, tab_sprites, tab_about]);
 ```
 
 # LuiText
+<img width="126" height="42" alt="image" src="https://github.com/user-attachments/assets/4d0519ac-7912-4875-81f0-d86daad69a2e" />
+
 _Description:_
 
 Just a text. By default, the text will be drawn within the size of the element, for example, if the text length is 500 pixels and the size of the element itself is 200, the right part of the text will be cut off and will be replaced by "...". But you can set the _scale_to_fit_ parameter to **true** when creating the element. Then all the text will fit, but it will be squashed into the element's frame or stretched if the height and width of the text is smaller than the element's frame.
@@ -413,6 +437,8 @@ text_video.setTextHalign(fa_right).setTextValign(fa_bottom);
 ```
 
 # LuiInput
+<img width="453" height="104" alt="image" src="https://github.com/user-attachments/assets/d81c1fce-d641-4e4b-ae06-126224052602" />
+
 _Description:_
 
 A field for entering text.
@@ -434,6 +460,8 @@ new LuiInput( , , , , , , "password", true, 32).setBinding(oDemo, "demo_password
 ```
 
 # LuiToggleButton
+<img width="205" height="57" alt="image" src="https://github.com/user-attachments/assets/fa91e7a7-e3cc-4e5d-ba5f-056d30d1aa50" />
+
 _Description:_
 
 Works like checkbox or switch, lights with accent color when value true.
@@ -473,6 +501,8 @@ new LuiToggleSwitch(, , 64).setBinding(oDemo, "demo_loading_state")
 ```
 
 # LuiWindow
+<img width="321" height="351" alt="image" src="https://github.com/user-attachments/assets/1288bfea-e0d0-4277-aa9b-dd9e05d473e3" />
+
 _Description:_
 
 A draggable window with a header, similar to Windows windows.
