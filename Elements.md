@@ -501,7 +501,7 @@ new LuiToggleSwitch(, , 64).setBinding(oDemo, "demo_loading_state")
 ```
 
 # LuiWindow
-<img width="321" height="351" alt="image" src="https://github.com/user-attachments/assets/1288bfea-e0d0-4277-aa9b-dd9e05d473e3" />
+<img width="315" height="345" alt="image" src="https://github.com/user-attachments/assets/f0bd51c4-9ce0-4d7a-a07e-e48843e491a2" />
 
 _Description:_
 
