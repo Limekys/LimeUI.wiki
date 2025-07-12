@@ -133,25 +133,25 @@ Set flexpanel(element) min/max sizes
 - **Returns:** `self` - The element itself for chaining  
 - **Example:** element.setMinMaxSize(100, 500, 50, 400)  
 
-## setFlexPadding
+## setPadding
 Set flexpanel padding  
 - **Arguments:** `_padding` (`real`) - The padding value  
 - **Returns:** `self` - The element itself for chaining  
-- **Example:** element.setFlexPadding(10)  
+- **Example:** element.setPadding(10)  
 
-## setFlexBorder
+## setGap
+Set flexpanel gap  
+- **Arguments:** `_gap` (`real`) - The gap value  
+- **Returns:** `self` - The element itself for chaining  
+- **Example:** element.setGap(5)  
+
+## setBorder
 Set flexpanel border  
 - **Arguments:**  
   - `_edge` (`constant.flexpanel_edge`) - The edge to apply the border to  
   - `_border` (`real`) - The border value  
 - **Returns:** `self` - The element itself for chaining  
-- **Example:** element.setFlexBorder(flexpanel_edge.all_edges, 2)  
-
-## setFlexGap
-Set flexpanel gap  
-- **Arguments:** `_gap` (`real`) - The gap value  
-- **Returns:** `self` - The element itself for chaining  
-- **Example:** element.setFlexGap(5)  
+- **Example:** element.setBorder(flexpanel_edge.all_edges, 2)  
 
 ## setFlexDirection
 Set flexpanel direction (default is flexpanel_flex_direction.column)  
