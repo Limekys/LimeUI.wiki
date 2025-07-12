@@ -364,7 +364,7 @@ sprite_youtube = new LuiImageButton(, , , 64, , sYoutube_64px, , , , , function(
 ```
 
 # LuiTabs
-<img width="570" height="74" alt="2025_07_13_02_16_Runner_KQaMctJB5k" src="https://github.com/user-attachments/assets/c0996c87-331f-4a9c-9dd0-5c6a1fcfc239" />
+<img width="568" height="365" alt="image" src="https://github.com/user-attachments/assets/045ad238-4b66-4727-9177-a906d5d9e790" />
 
 _Description:_
 
