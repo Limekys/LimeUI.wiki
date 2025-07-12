@@ -482,6 +482,8 @@ new LuiToggleButton(, , , , , , "ToggleButton");
 
 # LuiToggleSwitch
 <img width="207" height="63" alt="2025_07_13_02_08_Runner_bHRZNdPkih" src="https://github.com/user-attachments/assets/c05db3cb-6f67-49fb-bc52-8859dc05aeac" />
+<img width="207" height="58" alt="image" src="https://github.com/user-attachments/assets/d5834bf4-881a-4ac6-aa69-229be750c377" />
+
 
 _Description:_
 
