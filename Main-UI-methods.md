@@ -6,7 +6,11 @@ All logic of UI (Should be placed in Step event)
 
 ## render
 Draw UI (Should be placed in Draw GUI event)  
-- **Example:** main_ui.render()  
+- **Example:** main_ui.render()
+
+## animate
+Create animation for any variables of target element
+- **Example:** self.main_ui.animate(self, "slider_xoffset", _target_slider_xoffset, _anim_speed);
 
 # Checkers
 
