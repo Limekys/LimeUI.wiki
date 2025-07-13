@@ -1,3 +1,5 @@
+#macro LIMEUI_VERSION "2025.07.13"
+
 All these elements have initial 5 optional arguments x, y, width, height and name which do not have to be specified. In case, if x and y of the element are not specified, it will be placed on the screen automatically depending on the context. If width and height are not specified, they will also be set automatically depending on the context, taking into account the min_width and min_height specified in the style. If you don't specify the name of the element, nothing bad will happen, but then you won't have access to this element by getElement function of the main LuiMain container.
 
 # LuiBase
