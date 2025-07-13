@@ -1,3 +1,5 @@
+#macro LIMEUI_VERSION "2025.07.12"
+
 # luiShowMessage
 _Description:_
 
