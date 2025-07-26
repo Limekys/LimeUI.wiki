@@ -36,14 +36,6 @@ Get content array
 - **Returns:** `array` - The content array of the container element  
 - **Example:** element.getContent()  
 
-## getTopmostElement
-Returns the topmost element under the specified coordinates  
-- **Arguments:**  
-  - `_mouse_x` (`real`) - The x-coordinate of the mouse  
-  - `_mouse_y` (`real`) - The y-coordinate of the mouse  
-- **Returns:** `struct` or `undefined` - The topmost element under the mouse coordinates, or undefined if none  
-- **Example:** element.getTopmostElement(mouse_x, mouse_y)  
-
 # Setters
 
 ## set
