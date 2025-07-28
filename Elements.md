@@ -334,8 +334,11 @@ LuiImage([x], [y], [width], [height], [name], [sprite], [subimg], [color], [alph
 ```
 
 _Functions:_
-* setSprite(sprite) - Set sprite.
-* setColor(color) - Set blend color for sprite.
+* setSprite(sprite) - Set sprite
+* setSubimg(subimg) - Set subimg of sprite
+* setColor(color) - Set blend color for sprite
+* setAlpha(_alpha) - Set alpha for sprite
+* setMaintainAspect(_maintain_aspect) - Set maintain aspect of sprite
 
 _Example:_
 ```
@@ -356,8 +359,11 @@ LuiImageButton([x], [y], [width], [height], [name], [sprite], [subimg], [color],
 ```
 
 _Functions:_
-* setSprite(sprite) - Set sprite.
-* setColor(color) - Set blend color for sprite.
+* setSprite(sprite) - Set sprite
+* setSubimg(subimg) - Set subimg of sprite
+* setColor(color) - Set blend color for sprite
+* setAlpha(_alpha) - Set alpha for sprite
+* setMaintainAspect(_maintain_aspect) - Set maintain aspect of sprite
 
 _Example:_
 ```
