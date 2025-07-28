@@ -64,6 +64,7 @@ LuiButton([x], [y], [width], [height], [name], [text], [callback]);
 ```
 
 _Functions:_
+* setText(button_text) - Set button text.
 * setColor(color) - Set custom button color.
 * setIcon(sprite, scale) - Set icon sprite.
 
