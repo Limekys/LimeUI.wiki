@@ -27,7 +27,16 @@ LUI_EV_CLICK // Triggered when the element is clicked (full press-release cycle)
 ```
 
 # Functions
-addEventListener(event, function)
+
+## addEventListener
+_Description:_
+
+Add a callback for a specific event
+
+_Syntax:_
+```
+addEventListener(_eventType, _callback);
+```
 
 
 # Examples
