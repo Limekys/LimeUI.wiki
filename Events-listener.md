@@ -26,5 +26,12 @@ LUI_EV_DRAG_END // Triggered once when dragging ends
 LUI_EV_CLICK // Triggered when the element is clicked (full press-release cycle)
 ```
 
+# Functions
+addEventListener(event, function)
+
+
 # Examples
--
+## Click on image
+```
+spr_car_1 = new LuiImage( , , , , , sCar).addEventListener(LUI_EV_CLICK, function(_element) {print("Clicked on image!")});
+```
