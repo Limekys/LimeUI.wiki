@@ -28,19 +28,19 @@ LUI_EV_CLICK // Triggered when the element is clicked (full press-release cycle)
 
 # Functions
 
-## addEventListener
+## addEvent
 _Description:_
 
 Add a callback for a specific event
 
 _Syntax:_
 ```
-addEventListener(_eventType, _callback);
+addEvent(_eventType, _callback);
 ```
 
 
 # Examples
 ## Click on image
 ```
-spr_car_1 = new LuiImage( , , , , , sCar).addEventListener(LUI_EV_CLICK, function(_element) {print("Clicked on image!")});
+spr_car_1 = new LuiImage( , , , , , sCar).addEvent(LUI_EV_CLICK, function(_element) {print("Clicked on image!")});
 ```
