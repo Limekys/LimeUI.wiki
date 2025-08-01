@@ -3,7 +3,7 @@
 ## addEvent
 Add a callback for a specific event
 - **Arguments:** 
-  - `_eventType` (`string`) - The event type (constants of strings e.g., LUI_EV_CREATE, LUI_EV_CLICK)
+  - `_eventType` (`string`) - The event type ([constants of string](https://github.com/Limekys/LimeUI/wiki/Events-listener#list-of-events) e.g., LUI_EV_CREATE, LUI_EV_CLICK)
   - `_callback` (`function`) - The callback function to execute
 - **Returns:** `self` - The element itself for chaining  
 - **Example:** element.set(42)  
