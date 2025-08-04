@@ -20,7 +20,7 @@ LUI_EV_VALUE_UPDATE // Triggered when the element's value changes
 LUI_EV_SHOW // Triggered when the element becomes visible
 LUI_EV_HIDE // Triggered when the element becomes invisible
 LUI_EV_SIZE_UPDATE // Triggered when the element changes its size
-LUI_EV_DRAGGING // Triggered while the element is being dragged
+LUI_EV_DRAGGING // Triggered while the element is being dragged (returns the structure with the new coordinates of the element or mouse)
 LUI_EV_DRAG_START // Triggered once when dragging starts
 LUI_EV_DRAG_END // Triggered once when dragging ends
 LUI_EV_CLICK // Triggered when the element is clicked (full press-release cycle)
