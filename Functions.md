@@ -1,4 +1,4 @@
-#macro LIMEUI_VERSION "2025.07.12"
+> LIMEUI_VERSION "2025.07.12_ALPHA"
 
 # luiShowMessage
 _Description:_
