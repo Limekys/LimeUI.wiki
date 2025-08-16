@@ -27,7 +27,7 @@ Prepare your object for UI. Its can be your main controller object or separated 
 You can define the [style](https://github.com/Limekys/LimeUI/wiki/Styles) either in this object or in any other object, something like "objInitialisation" if you have one, the main thing is that the style should be defined before creating your interface.
 
 Init style just for simple example:
-```
+```gml
 my_style = new LuiStyle()
 	.setPadding(16)
 	.setFonts(fDemo, fDemo)
@@ -37,26 +37,26 @@ my_style = new LuiStyle()
 
 ### 📅 Create and render UI
 In **Create** event init main UI component and set style for it:
-```
+```gml
 game_ui = new LuiMain().setStyle(my_style);
 ```
 In **Step** event add update for game_ui:
-```
+```gml
 game_ui.update();
 ```
 In **Draw GUI** event add render for game_ui:
-```
+```gml
 game_ui.render();
 ```
 And in **Clean Up** event add destroy event of your ui:
-```
+```gml
 game_ui.destroy();
 ```
 Now your UI is ready, but if you run the game, you won't see anything because we haven't added any components on it!
 
 ### 🥇 Create first component
 Go to **Create** event and create [button component](https://github.com/Limekys/LimeUI/wiki/Components#luibutton) and add it to game_ui:
-```
+```gml
 hello_button = new LuiButton();
 game_ui.addContent(hello_button);
 ```
