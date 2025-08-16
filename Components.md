@@ -2,9 +2,7 @@
 
 All components accept an optional `_params` structure that defines their properties. This structure includes base parameters (`x`, `y`, `width`, `height`, `name`) and additional parameters specific to each component, none of which are required. If `x` and `y` are not specified in `_params`, the component is placed on the screen automatically based on the context. If `width` and `height` are not provided, they are set automatically according to the context, taking into account `min_width` and `min_height` defined in the component's style. If the `name` parameter is omitted, the component functions normally but cannot be accessed via the `getElement` method of the main `LuiMain` container. Additional parameters for each component are listed in their respective documentation sections below.
 
-# Components
-
-## LuiBox
+# LuiBox
 
 Colored and may be transparent rectangle area.  
 **Available parameters:**  
@@ -26,7 +24,7 @@ Set alpha for block area (default is 0.5)
 - `{real} _alpha`  
 
 
-## LuiButton
+# LuiButton
 
 It's just a button.  
 **Available parameters:**  
@@ -59,7 +57,7 @@ Set custom button color
 - `{real} _alpha`  
 
 
-## LuiCheckbox
+# LuiCheckbox
 
 A button with a boolean value, either marked or unmarked.  
 **Available parameters:**  
@@ -74,7 +72,7 @@ Set display text of checkbox (render right of checkbox)
 - `{string} _text`  
 
 
-## LuiComboBox
+# LuiComboBox
 
 Drop-down list.  
 **Available parameters:**  
@@ -110,10 +108,10 @@ Set new combobox text and close combobox
 - `{Struct} [_params] Struct with parameters`  
 
 
-## LuiContainer
+# LuiContainer
 
 An empty, invisible container for elements with padding on the sides for elements with column stacking  
-## LuiImage
+# LuiImage
 
 This item displays the specified sprite with certain settings.  
 **Available parameters:**  
@@ -159,7 +157,7 @@ Set maintain aspect of sprite
 - `{bool} _maintain_aspect`  
 
 
-## LuiImageButton
+# LuiImageButton
 
 This item displays the specified sprite with certain settings but works like a button.  
 **Available parameters:**  
@@ -169,7 +167,7 @@ color
 alpha  
 maintain_aspect  
 
-## LuiInput
+# LuiInput
 
 A field for entering text.  
 **Available parameters:**  
@@ -247,7 +245,7 @@ Return real number or _default_value
 **Returns:**  
 - `{real}`  
 
-## LuiMain
+# LuiMain
 
 Main UI container which would control and render your UI.  
 ## Methods
@@ -280,13 +278,13 @@ Get element by name
 **Returns:**  
 - `{Struct}`  
 
-## LuiPanel
+# LuiPanel
 
 A visually visible container for placing elements in it.  
 **Available parameters:**  
 allow_rescaling  
 
-## LuiProgressBar
+# LuiProgressBar
 
 A progress bar for display loading/filling anything  
 **Available parameters:**  
@@ -333,7 +331,7 @@ Sets bar height
 - `{real} _height`  
 
 
-## LuiProgressRing
+# LuiProgressRing
 
 A progress ring for display loading/filling anything  
 **Available parameters:**  
@@ -344,7 +342,7 @@ rounding
 display_value  
 bar_height  
 
-## LuiScrollPanel
+# LuiScrollPanel
 
 Panel with the ability to scroll down/up.  
 ## Methods
@@ -352,7 +350,7 @@ Panel with the ability to scroll down/up.
 Delete scroll panel content
 
 
-## LuiSlider
+# LuiSlider
 
 Slider with a limited value from and to, e.g. to change the volume.  
 **Available parameters:**  
@@ -364,7 +362,7 @@ display_value
 bar_height  
 knob_extender  
 
-## LuiSurface
+# LuiSurface
 
 This element displays the specified surface with certain settings.  
 **Available parameters:**  
@@ -406,7 +404,7 @@ Set maintain aspect of surface
 Update surface if visible (should be called from main object where you draw surface)
 
 
-## LuiTabs
+# LuiTabs
 
 Panel with tabs  
 **Available parameters:**  
@@ -462,7 +460,7 @@ Activate current tab
 Deactivate current tab
 
 
-## LuiText
+# LuiText
 
 Just a text.  
 **Available parameters:**  
@@ -500,7 +498,7 @@ Set scale to fit text
 - `{bool} _scale_to_fit True is scale text to fit element size`  
 
 
-## LuiToggleButton
+# LuiToggleButton
 
 Works like checkbox or switch, lights with accent color when value true  
 **Available parameters:**  
@@ -508,7 +506,7 @@ text
 color  
 value  
 
-## LuiToggleSwitch
+# LuiToggleSwitch
 
 A switch in the form of a small slider that can be in the on and off position  
 **Available parameters:**  
@@ -523,7 +521,7 @@ Set display text (render right of element)
 - `{string} _text`  
 
 
-## LuiTween
+# LuiTween
 
 A Tween object that handles animating a single property of an element.  
 ## Methods
@@ -531,7 +529,7 @@ A Tween object that handles animating a single property of an element.
 Updates the animation state. Returns true if still running.
 
 
-## LuiWindow
+# LuiWindow
 
 A draggable window with a header, similar to Windows windows  
 **Available parameters:**  
