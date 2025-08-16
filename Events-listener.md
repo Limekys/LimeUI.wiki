@@ -1,4 +1,4 @@
-> LIMEUI_VERSION "2025.08.14_ALPHA"
+> LIMEUI_VERSION "2025.08.16"
 
 LimeUI has an event listener system. By default, each element already has its own events for calling the element's special functionality. However, you can add your own events to any elements when designing the UI.
 
