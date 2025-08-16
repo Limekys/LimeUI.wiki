@@ -73,7 +73,7 @@ with(ui_style_dark) {
 
 Ultimately you definitely need to tie the style to your UI:
 
-```
+```gml
 my_ui = new LuiMain().setStyle(ui_style_dark);
 ```
 
