@@ -1,4 +1,4 @@
-> LIMEUI_VERSION "2025.07.12_ALPHA"
+> LIMEUI_VERSION "2025.08.14_ALPHA"
 
 # luiShowMessage
 _Description:_
