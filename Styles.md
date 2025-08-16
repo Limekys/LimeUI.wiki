@@ -6,7 +6,6 @@ Styles set the overall look of the entire UI. The LuiStyles constructor contains
 
 # Example of creating a style
 
-You can take the style from the DEMO as a basis and edit it to your liking:
 
 ```
 // Create Dark style theme
