@@ -66,8 +66,8 @@ I would also like to note that let's say that all elements have a width of 128 p
 
 ```
 hello_button = new LuiButton({width: 128, height: 32, name: "btnHelloWorld", text: "Hello world!"});
-second_button = new LuiButton({width: 128, height: 32, name: "btn2", text: "Second button"}).addEvent(LUI_EV_CLICK, function() {room_goto(rDemo)});
-third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"}).addEvent(LUI_EV_CLICK, function() {room_goto(rDemo2)});
+second_button = new LuiButton({width: 128, height: 32, name: "btn2", text: "Second button"});
+third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"});
 
 game_ui.addContent([
 	new LuiFlexRow().addContent([
@@ -82,8 +82,8 @@ If we make the width of any element, for example the middle one, automatic, it w
 
 ```
 hello_button = new LuiButton({width: 128, height: 32, name: "btnHelloWorld", text: "Hello world!"});
-second_button = new LuiButton({height: 32, name: "btn2", text: "Second button"}).addEvent(LUI_EV_CLICK, function() {room_goto(rDemo)});
-third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"}).addEvent(LUI_EV_CLICK, function() {room_goto(rDemo2)});
+second_button = new LuiButton({height: 32, name: "btn2", text: "Second button"});
+third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"});
 
 game_ui.addContent([
 	new LuiFlexRow().addContent([
