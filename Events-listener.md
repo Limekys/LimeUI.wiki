@@ -36,7 +36,7 @@ _Description:_
 Add a callback for a specific event
 
 _Syntax:_
-```
+```gml
 addEvent(_eventType, _callback);
 ```
 
