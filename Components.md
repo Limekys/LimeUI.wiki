@@ -7,7 +7,7 @@ All components accept an optional `_params` structure that defines their propert
 ## LuiBox
 
 Colored and may be transparent rectangle area.  
-Available parameters:  
+**Available parameters:**  
 color  
 alpha  
 
@@ -15,19 +15,21 @@ alpha
 ### `setColor`
 Set color for block area (default is c_black)
 
-#### Parameters
-- `{any} _color`
+**Parameters:**  
+- `{any} _color`  
+
 
 ### `setAlpha`
 Set alpha for block area (default is 0.5)
 
-#### Parameters
-- `{real} _alpha`
+**Parameters:**  
+- `{real} _alpha`  
+
 
 ## LuiButton
 
 It's just a button.  
-Available parameters:  
+**Available parameters:**  
 text  
 color  
 
@@ -35,29 +37,32 @@ color
 ### `setText`
 Set button text
 
-#### Parameters
-- `{string} _button_text`
+**Parameters:**  
+- `{string} _button_text`  
+
 
 ### `setColor`
 Set custom button color
 
-#### Parameters
-- `{any} _button_color`
+**Parameters:**  
+- `{any} _button_color`  
+
 
 ### `setIcon`
 
 
-#### Parameters
-- `{Asset.GMSprite} _sprite`
-- `{real} _scale`
-- `{real} _angle`
-- `{any} _color`
-- `{real} _alpha`
+**Parameters:**  
+- `{Asset.GMSprite} _sprite`  
+- `{real} _scale`  
+- `{real} _angle`  
+- `{any} _color`  
+- `{real} _alpha`  
+
 
 ## LuiCheckbox
 
 A button with a boolean value, either marked or unmarked.  
-Available parameters:  
+**Available parameters:**  
 value  
 text  
 
@@ -65,21 +70,23 @@ text
 ### `setText`
 Set display text of checkbox (render right of checkbox)
 
-#### Parameters
-- `{string} _text`
+**Parameters:**  
+- `{string} _text`  
+
 
 ## LuiComboBox
 
 Drop-down list.  
-Available parameters:  
+**Available parameters:**  
 placeholder  
 
 ## Methods
 ### `setPlaceholder`
 Set placeholder text
 
-#### Parameters
-- `{string} _placeholder`
+**Parameters:**  
+- `{string} _placeholder`  
+
 
 ### `toggle`
 Toggle combobox open/close
@@ -88,8 +95,9 @@ Toggle combobox open/close
 ### `addItems`
 Add items //???//
 
-#### Parameters
-- `{struct,array} _items Element or array of elements`
+**Parameters:**  
+- `{struct,array} _items Element or array of elements`  
+
 
 ### `removeItem`
 Remove items //???//
@@ -98,8 +106,9 @@ Remove items //???//
 ### `chooseItem`
 Set new combobox text and close combobox
 
-#### Parameters
-- `{Struct} [_params] Struct with parameters`
+**Parameters:**  
+- `{Struct} [_params] Struct with parameters`  
+
 
 ## LuiContainer
 
@@ -107,7 +116,7 @@ An empty, invisible container for elements with padding on the sides for element
 ## LuiImage
 
 This item displays the specified sprite with certain settings.  
-Available parameters:  
+**Available parameters:**  
 value  
 subimg  
 color  
@@ -118,37 +127,42 @@ maintain_aspect
 ### `setSprite`
 Set sprite
 
-#### Parameters
-- `{asset.GMSprite} _sprite`
+**Parameters:**  
+- `{asset.GMSprite} _sprite`  
+
 
 ### `setSubimg`
 Set subimg of sprite
 
-#### Parameters
-- `{real} _subimg`
+**Parameters:**  
+- `{real} _subimg`  
+
 
 ### `setColor`
 Set blend color for sprite
 
-#### Parameters
-- `{any} _color_blend`
+**Parameters:**  
+- `{any} _color_blend`  
+
 
 ### `setAlpha`
 Set alpha for sprite
 
-#### Parameters
-- `{real} _alpha`
+**Parameters:**  
+- `{real} _alpha`  
+
 
 ### `setMaintainAspect`
 Set maintain aspect of sprite
 
-#### Parameters
-- `{bool} _maintain_aspect`
+**Parameters:**  
+- `{bool} _maintain_aspect`  
+
 
 ## LuiImageButton
 
 This item displays the specified sprite with certain settings but works like a button.  
-Available parameters:  
+**Available parameters:**  
 value  
 subimg  
 color  
@@ -158,7 +172,7 @@ maintain_aspect
 ## LuiInput
 
 A field for entering text.  
-Available parameters:  
+**Available parameters:**  
 value  
 placeholder  
 is_masked (bool, default: false, masks text with dots)  
@@ -171,58 +185,67 @@ allowed_chars (string of allowed chars, e.g. "!@", takes priority over excluded_
 ### `setText`
 Set text
 
-#### Parameters
-- `{string} _text`
+**Parameters:**  
+- `{string} _text`  
+
 
 ### `setPlaceholder`
 Set placeholder text
 
-#### Parameters
-- `{string} _placeholder`
+**Parameters:**  
+- `{string} _placeholder`  
+
 
 ### `setMasked`
 Set whether text is masked (displayed as dots)
 
-#### Parameters
-- `{bool} _is_masked Enable masked mode (true) or show text (false)`
+**Parameters:**  
+- `{bool} _is_masked Enable masked mode (true) or show text (false)`  
+
 
 ### `setMaxLength`
 Set text max length
 
-#### Parameters
-- `{real} _max_length`
+**Parameters:**  
+- `{real} _max_length`  
+
 
 ### `setInputMode`
 Set input mode
 
-#### Parameters
-- `{real} _mode LUI_INPUT_MODE`
+**Parameters:**  
+- `{real} _mode LUI_INPUT_MODE`  
+
 
 ### `setExcludedChars`
 Set excluded characters (string)
 
-#### Parameters
-- `{string} _chars Forbidden chars, e.g. "!@#"`
+**Parameters:**  
+- `{string} _chars Forbidden chars, e.g. "!@#"`  
+
 
 ### `setAllowedChars`
 Set allowed characters (string)
 
-#### Parameters
-- `{string} _chars Allowed chars, e.g. "!@", takes priority over excluded_chars`
+**Parameters:**  
+- `{string} _chars Allowed chars, e.g. "!@", takes priority over excluded_chars`  
+
 
 ### `setIncorrect`
 Set whether input is marked as incorrect (affects border, background, and placeholder color)
 
-#### Parameters
-- `{bool} _is_incorrect Mark input as incorrect (true) or not (false)`
+**Parameters:**  
+- `{bool} _is_incorrect Mark input as incorrect (true) or not (false)`  
+
 
 ### `getReal`
 Return real number or _default_value
 
-#### Parameters
-- `{real} [_default_value] Value to return if string is not a valid number, default is 0`
-#### Returns
-- `{real}`
+**Parameters:**  
+- `{real} [_default_value] Value to return if string is not a valid number, default is 0`  
+
+**Returns:**  
+- `{real}`  
 
 ## LuiMain
 
@@ -235,8 +258,9 @@ Create animation for any variables of target element
 ### `displayFocusedElement`
 Set flag to display or not display white rectangle on focused element
 
-#### Parameters
-- `{bool} _display`
+**Parameters:**  
+- `{bool} _display`  
+
 
 ### `isInteracting`
 Return true if we interacting with UI at the moment with mouse or keyboard
@@ -253,19 +277,19 @@ Return true if we interacting with UI at the moment with keyboard
 ### `getElement`
 Get element by name
 
-#### Returns
-- `{Struct}`
+**Returns:**  
+- `{Struct}`  
 
 ## LuiPanel
 
 A visually visible container for placing elements in it.  
-Available parameters:  
+**Available parameters:**  
 allow_rescaling  
 
 ## LuiProgressBar
 
 A progress bar for display loading/filling anything  
-Available parameters:  
+**Available parameters:**  
 value  
 min_value  
 max_value  
@@ -277,37 +301,42 @@ bar_height
 ### `setMinValue`
 Set min value
 
-#### Parameters
-- `{real} _min_value`
+**Parameters:**  
+- `{real} _min_value`  
+
 
 ### `setMaxValue`
 Set max value
 
-#### Parameters
-- `{real} _max_value`
+**Parameters:**  
+- `{real} _max_value`  
+
 
 ### `setDisplayValue`
 Set state of value (show/hide)
 
-#### Parameters
-- `{bool} _display_value True - show value, False - hide value`
+**Parameters:**  
+- `{bool} _display_value True - show value, False - hide value`  
+
 
 ### `setRounding`
 Sets the rounding rule for the value (0 - no rounding, 0.1 - round to tenths...).
 
-#### Parameters
-- `{real} _rounding`
+**Parameters:**  
+- `{real} _rounding`  
+
 
 ### `setBarHeight`
 Sets bar height
 
-#### Parameters
-- `{real} _height`
+**Parameters:**  
+- `{real} _height`  
+
 
 ## LuiProgressRing
 
 A progress ring for display loading/filling anything  
-Available parameters:  
+**Available parameters:**  
 value  
 min_value  
 max_value  
@@ -326,7 +355,7 @@ Delete scroll panel content
 ## LuiSlider
 
 Slider with a limited value from and to, e.g. to change the volume.  
-Available parameters:  
+**Available parameters:**  
 value  
 min_value  
 max_value  
@@ -338,7 +367,7 @@ knob_extender
 ## LuiSurface
 
 This element displays the specified surface with certain settings.  
-Available parameters:  
+**Available parameters:**  
 value  
 color  
 alpha  
@@ -348,26 +377,30 @@ maintain_aspect
 ### `setSurface`
 Set surface id
 
-#### Parameters
-- `{id.Surface} _surface`
+**Parameters:**  
+- `{id.Surface} _surface`  
+
 
 ### `setColor`
 Set blend color
 
-#### Parameters
-- `{any} _color_blend`
+**Parameters:**  
+- `{any} _color_blend`  
+
 
 ### `setAlpha`
 Set alpha
 
-#### Parameters
-- `{real} _alpha`
+**Parameters:**  
+- `{real} _alpha`  
+
 
 ### `setMaintainAspect`
 Set maintain aspect of surface
 
-#### Parameters
-- `{bool} _maintain_aspect`
+**Parameters:**  
+- `{bool} _maintain_aspect`  
+
 
 ### `updateSurface`
 Update surface if visible (should be called from main object where you draw surface)
@@ -376,7 +409,7 @@ Update surface if visible (should be called from main object where you draw surf
 ## LuiTabs
 
 Panel with tabs  
-Available parameters:  
+**Available parameters:**  
 tab_height  
 tab_indent  
 
@@ -384,20 +417,23 @@ tab_indent
 ### `setTabHeight`
 Set tabs height
 
-#### Parameters
-- `{real} _tab_height`
+**Parameters:**  
+- `{real} _tab_height`  
+
 
 ### `setTabIndent`
 Set tabs indent
 
-#### Parameters
-- `{real} _tab_indent`
+**Parameters:**  
+- `{real} _tab_indent`  
+
 
 ### `addTabs`
 Add LuiTab's
 
-#### Parameters
-- `{struct,array} _tabs`
+**Parameters:**  
+- `{struct,array} _tabs`  
+
 
 ### `switchTab`
 Switch tab to another
@@ -414,8 +450,9 @@ Removes tab (WIP)
 ### `setActiveState`
 Set active state of tab
 
-#### Parameters
-- `{bool} _is_active`
+**Parameters:**  
+- `{bool} _is_active`  
+
 
 ### `tabActivate`
 Activate current tab
@@ -428,7 +465,7 @@ Deactivate current tab
 ## LuiText
 
 Just a text.  
-Available parameters:  
+**Available parameters:**  
 value  
 text_halign  
 text_valign  
@@ -438,31 +475,35 @@ scale_to_fit
 ### `setText`
 Set text
 
-#### Parameters
-- `{string} _text`
+**Parameters:**  
+- `{string} _text`  
+
 
 ### `setTextHalign`
 Set horizontal aligment of text.
 
-#### Parameters
-- `{constant.HAlign} _halign`
+**Parameters:**  
+- `{constant.HAlign} _halign`  
+
 
 ### `setTextValign`
 Set vertical aligment of text.
 
-#### Parameters
-- `{constant.VAlign} _valign`
+**Parameters:**  
+- `{constant.VAlign} _valign`  
+
 
 ### `setScaleToFit`
 Set scale to fit text
 
-#### Parameters
-- `{bool} _scale_to_fit True is scale text to fit element size`
+**Parameters:**  
+- `{bool} _scale_to_fit True is scale text to fit element size`  
+
 
 ## LuiToggleButton
 
 Works like checkbox or switch, lights with accent color when value true  
-Available parameters:  
+**Available parameters:**  
 text  
 color  
 value  
@@ -470,7 +511,7 @@ value
 ## LuiToggleSwitch
 
 A switch in the form of a small slider that can be in the on and off position  
-Available parameters:  
+**Available parameters:**  
 text  
 value  
 
@@ -478,8 +519,9 @@ value
 ### `setText`
 Set display text (render right of element)
 
-#### Parameters
-- `{string} _text`
+**Parameters:**  
+- `{string} _text`  
+
 
 ## LuiTween
 
@@ -492,15 +534,16 @@ Updates the animation state. Returns true if still running.
 ## LuiWindow
 
 A draggable window with a header, similar to Windows windows  
-Available parameters:  
+**Available parameters:**  
 title  
 
 ## Methods
 ### `setTitle`
 Set window title
 
-#### Parameters
-- `{string} _title`
+**Parameters:**  
+- `{string} _title`  
+
 
 ### `toggleWindow`
 Toggle window show or hide
