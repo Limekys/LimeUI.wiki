@@ -7,7 +7,7 @@ Styles set the overall look of the entire UI. The LuiStyles constructor contains
 # Example of creating a style
 
 
-```
+```gml
 // Create Dark style theme
 ui_style_dark = new LuiStyle()
 	.setMinSize(32, 32)
@@ -29,7 +29,7 @@ ui_style_dark = new LuiStyle()
 
 Or like this:
 
-```
+```gml
 ui_style_dark = new LuiStyle();
 ui_style_dark.setMinSize(32, 32);
 ui_style_dark.setPadding(16);
@@ -50,7 +50,7 @@ ui_style_dark.setSounds(sndBasicClick);
 
 Or like this:
 
-```
+```gml
 ui_style_dark = new LuiStyle();
 with(ui_style_dark) {
 	setMinSize(32, 32);
