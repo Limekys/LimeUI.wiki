@@ -68,15 +68,16 @@ We'll end up with something like this:
 
 ![image](https://github.com/user-attachments/assets/794fc6f2-cdf9-4eb6-a1fb-5278bc963235)
 
-Let's add some text to it, size it and centre it.
+Let's add some text to a button, size it, and center it.
 
-Let's modify our code like this:
-```
-hello_button = new LuiButton( , , 128, 32, "btnHelloWorld", "Hello world!");
+Here's the updated code using the `_params` structure:
+```gml
+hello_button = new LuiButton({ width: 128, height: 32, name: "btnHelloWorld", text: "Hello world!" });
 game_ui.centerContent().addContent(hello_button);
 ```
-We don't have to write the coordinates if we want to keep them automatic, instead of empty values the LUI_AUTO macro is substituted. If you find it very "annoying" you can write LUI_AUTO yourself. Next, we specified the size of the button 128 in width and 32 in height, we also specified the unique identifier of the element "btnHelloWorld" and the text on the button "Hello world!".
-After that we added a chained function centerContent() for our main element game_ui, which adds centering settings for all elements inside it. We could also add it at the very beginning after creating the UI, we could write it at the very end after the addContent function, or we could write it as a separate line at the end of the code like: game_ui.centerContent(); In general, it doesn't matter where you do it, but I prefer it this way.
+You don't need to specify x and y in the _params structure if you want automatic placement. Here, we set the button's size to 128 width and 32 height, assigned a unique identifier "btnHelloWorld", and set the button's text to "Hello world!".
+
+After that, we used the chained centerContent() method on the main game_ui element to apply centering settings for all its contents. You can call centerContent() at any point: right after creating game_ui, after addContent, or as a separate line like game_ui.centerContent();. The order doesn't matter, but this approach is clean and readable.
 
 We ended up with this:
 
