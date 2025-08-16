@@ -1,4 +1,4 @@
-> LIMEUI_VERSION "2025.08.16"
+> LIMEUI_VERSION "2025."
 
 # Constructor
 
