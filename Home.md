@@ -36,7 +36,7 @@ my_style = new LuiStyle()
 ```
 
 ### 📅 Create and render UI
-In **Create** event init main UI element and set style for it:
+In **Create** event init main UI component and set style for it:
 ```
 game_ui = new LuiMain().setStyle(my_style);
 ```
@@ -52,10 +52,10 @@ And in **Clean Up** event add destroy event of your ui:
 ```
 game_ui.destroy();
 ```
-Now your UI is ready, but if you run the game, you won't see anything because we haven't added any elements on it!
+Now your UI is ready, but if you run the game, you won't see anything because we haven't added any components on it!
 
-### 🥇 Create first element
-To add your first element go to **Create** event and create [button element](https://github.com/Limekys/LimeUI/wiki/Components#luibutton) and add it to game_ui:
+### 🥇 Create first component
+Go to **Create** event and create [button component](https://github.com/Limekys/LimeUI/wiki/Components#luibutton) and add it to game_ui:
 ```
 hello_button = new LuiButton();
 game_ui.addContent(hello_button);
@@ -77,7 +77,7 @@ game_ui.centerContent().addContent(hello_button);
 ```
 You don't need to specify x and y in the _params structure if you want automatic placement. Here, we set the button's size to 128 width and 32 height, assigned a unique identifier "btnHelloWorld", and set the button's text to "Hello world!".
 
-After that, we used the chained centerContent() method on the main game_ui element to apply centering settings for all its contents. You can call centerContent() at any point: right after creating game_ui, after addContent, or as a separate line like game_ui.centerContent();. The order doesn't matter, but this approach is clean and readable.
+After that, we used the chained centerContent() method on the main game_ui component to apply centering settings for all its contents. You can call centerContent() at any point: right after creating game_ui, after addContent, or as a separate line like game_ui.centerContent();. The order doesn't matter, but this approach is clean and readable.
 
 We ended up with this:
 
