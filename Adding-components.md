@@ -6,13 +6,13 @@ At the moment LimeUI is designed so that each component has a method addContent.
 
 # Basic
 For example, to add 1 component to the screen, let it be an ordinary button, we just need to call the addContent method of the component you need and write it as a parameter of this method:
-```
+```gml
 game_ui.addContent(hello_button);
 ```
 ![image](https://github.com/user-attachments/assets/76f27db0-71d0-4ad1-8568-bc1c5bfed515)
 
 We can add a few items separately:
-```
+```gml
 game_ui.addContent(hello_button);
 game_ui.addContent(second_button);
 game_ui.addContent(third_button);
@@ -20,7 +20,7 @@ game_ui.addContent(third_button);
 ![image](https://github.com/user-attachments/assets/48836087-2d45-46c5-baf3-1d30ef88b27e)
 
 But you can also add multiple items at once, to do so, send them as an array, this will produce the same result as the previous variant of adding components:
-```
+```gml
 game_ui.addContent([
 	hello_button,
 	second_button,
@@ -33,7 +33,7 @@ game_ui.addContent([
 
 # Chain method
 The main feature of the LimeUI system is the ability to add components in a chain, not just separately. Here is an example of adding components to a chain:
-```
+```gml
 game_ui.addContent([
 	hello_button,
 	new LuiPanel().addContent([
@@ -50,7 +50,7 @@ game_ui.addContent([
 
 # Width ratio
 We also have the ability to place multiple components using the width ratio. To do this, the last component in the array should be an array of ratio numbers from 0 to 1. For example:
-```
+```gml
 game_ui.addContent([
 	new LuiFlexRow().addContent([
 		hello_button, second_button, third_button, [0.3, 0.6, 0.1]
@@ -66,7 +66,7 @@ We put our buttons in the helper component which sorts components in a row and t
 # Useful notes
 I would also like to note that let's say that all components have a width of 128 pixels. This is what happens if all components have a specified width, but the total width of the container is wider:
 
-```
+```gml
 hello_button = new LuiButton({width: 128, height: 32, name: "btnHelloWorld", text: "Hello world!"});
 second_button = new LuiButton({width: 128, height: 32, name: "btn2", text: "Second button"});
 third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"});
@@ -82,7 +82,7 @@ game_ui.addContent([
 
 If we make the width of any component, for example the middle one, automatic, it will stretch to fit all the remaining space:
 
-```
+```gml
 hello_button = new LuiButton({width: 128, height: 32, name: "btnHelloWorld", text: "Hello world!"});
 second_button = new LuiButton({height: 32, name: "btn2", text: "Second button"});
 third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"});
