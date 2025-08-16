@@ -65,9 +65,9 @@ We put our buttons in the helper element which sorts elements in a row and the l
 I would also like to note that let's say that all elements have a width of 128 pixels. This is what happens if all elements have a specified width, but the total width of the container is wider:
 
 ```
-hello_button = new LuiButton( , , 128, 32, "btnHelloWorld", "Hello world!");
-second_button = new LuiButton( , , 128, 32, "btn2", "Second button", function() { room_goto(rDemo) });
-third_button = new LuiButton( , , 128, 32, "btn3", "Third button", function() { room_goto(rDemo2) });
+hello_button = new LuiButton({width: 128, height: 32, name: "btnHelloWorld", text: "Hello world!"});
+second_button = new LuiButton({width: 128, height: 32, name: "btn2", text: "Second button"}).addEvent(LUI_EV_CLICK, function() {room_goto(rDemo)});
+third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"}).addEvent(LUI_EV_CLICK, function() {room_goto(rDemo2)});
 
 game_ui.addContent([
 	new LuiFlexRow().addContent([
@@ -81,9 +81,9 @@ game_ui.addContent([
 If we make the width of any element, for example the middle one, automatic, it will stretch to fit all the remaining space:
 
 ```
-hello_button = new LuiButton( , , 128, 32, "btnHelloWorld", "Hello world!");
-second_button = new LuiButton( , , , 32, "btn2", "Second button", function() { room_goto(rDemo) });
-third_button = new LuiButton( , , 128, 32, "btn3", "Third button", function() { room_goto(rDemo2) });
+hello_button = new LuiButton({width: 128, height: 32, name: "btnHelloWorld", text: "Hello world!"});
+second_button = new LuiButton({height: 32, name: "btn2", text: "Second button"}).addEvent(LUI_EV_CLICK, function() {room_goto(rDemo)});
+third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"}).addEvent(LUI_EV_CLICK, function() {room_goto(rDemo2)});
 
 game_ui.addContent([
 	new LuiFlexRow().addContent([
