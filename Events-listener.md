@@ -43,7 +43,7 @@ addEvent(_eventType, _callback);
 
 # Examples
 ## Click on image
-```
+```gml
 spr_car_1 = new LuiImage( , , , , "sCar", sCar);
 spr_car_1.addEvent(LUI_EV_CLICK, function(_element) {
     print($"Clicked on image {_element.name}!")
