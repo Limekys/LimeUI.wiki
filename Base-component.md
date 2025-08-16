@@ -1,3 +1,5 @@
+> LIMEUI_VERSION "2025.08.14_ALPHA"
+
 # LuiBase
 
 The basic constructor of all elements, which contains all the basic functions and logic of each element.  
