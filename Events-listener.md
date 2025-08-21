@@ -28,7 +28,7 @@ LUI_EV_DRAG_END // Triggered once when dragging ends
 LUI_EV_CLICK // Triggered when the element is clicked (full press-release cycle)
 ```
 
-# Functions
+# Methods
 
 ## addEvent
 _Description:_
