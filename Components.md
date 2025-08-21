@@ -1,6 +1,6 @@
 > LIMEUI_VERSION "2025.08.17"
 
-All components accept an optional `_params` structure that defines their properties. This structure includes base parameters (`x`, `y`, `width`, `height`, `name`) and additional parameters specific to each component, none of which are required. If `x` and `y` are not specified in `_params`, the component is placed on the screen automatically based on the context. If `width` and `height` are not provided, they are set automatically according to the context, taking into account `min_width` and `min_height` defined in the component's style. If the `name` parameter is omitted, the component functions normally but cannot be accessed via the `getElement` method of the main `LuiMain` container. Additional parameters for each component are listed in their respective documentation sections below.
+All components accept an optional `_params` structure that defines their properties. This structure includes [base parameters](https://github.com/Limekys/LimeUI/wiki/Base-component#luibase) and additional parameters specific to each component, none of which are required. If `x` and `y` are not specified in `_params`, the component is placed on the screen automatically. If `width` and `height` are not provided, they are set automatically according to the context. If the `name` parameter is omitted, the component functions normally but cannot be accessed via the `getElement` method of the main `LuiMain` container. Additional parameters for each component are listed in their respective documentation sections below.
 
 # LuiBox
 
