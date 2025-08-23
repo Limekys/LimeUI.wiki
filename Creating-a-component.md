@@ -1,3 +1,5 @@
+> LIMEUI_VERSION "2025.08.17"
+
 # Component structure
 You can design your components however you like, but I prefer to stick to this structure for each component. Each component must inherit from LuiBase at a minimum.
 ```gml
