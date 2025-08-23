@@ -55,7 +55,12 @@ function LuiComponent(_params = {}) : LuiBase(_params) constructor {
 ```
 
 # Inheritance
-//???//
+You can inherit components from each other, as implemented, for example, with LuiSlider, which inherits from LuiProgressBar. The inherited component naturally inherits all parent variables, as well as its events, so there is no need to call the logic in the events of the inherited component.
+```gml
+function LuiSlider(_params = {}) : LuiProgressBar(_params) constructor {
+    ...
+}
+```
 
 # Custom container
 //???//
