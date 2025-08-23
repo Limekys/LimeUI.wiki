@@ -22,7 +22,7 @@ function LuiComponent(_params = {}) : LuiBase(_params) constructor {
     self.component_variable1 = false;
     ...
 
-    // Public params methods for chaining
+    // Params methods for chaining
     static setParameter1 = function(_value) {
 		self.parameter1 = _value;
 		return self;
@@ -32,6 +32,12 @@ function LuiComponent(_params = {}) : LuiBase(_params) constructor {
     // Private component methods
     ///@ignore
 	static _privateMethod = function() {
+		...
+	}
+    ...
+
+    // Public component methods
+	static publicMethod = function() {
 		...
 	}
     ...
