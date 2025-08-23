@@ -111,6 +111,3 @@ function LuiScrollPanel(_params = {}) : LuiBase(_params) constructor {
 	});
 }
 ```
-
-# Other
-//???//
