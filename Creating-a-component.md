@@ -1,2 +1,11 @@
-# Create your own component
+# Component structure
+//???//
+
+# Inheritance
+//???//
+
+# Custom container
+//???//
+
+# Other
 //???//
