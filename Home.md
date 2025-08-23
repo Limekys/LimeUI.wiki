@@ -62,7 +62,7 @@ game_ui.addContent(hello_button);
 ```
 Since we have not specified any dimensions or position for the button, it will be placed on the screen automatically. And since LuiMain creates an interface the same size as your game screen, the button will be stretched to its full width automatically. 
 
-*More info about how _addContent_ works you can find [HERE](https://github.com/Limekys/LimeUI/wiki/Adding-components)
+*More info about how _addContent_ works you can find [HERE](https://github.com/Limekys/LimeUI/wiki/Adding-elements)
 
 We'll end up with something like this:
 
