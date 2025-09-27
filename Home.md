@@ -15,7 +15,9 @@ Choose LimeUI file last version you download, then choose "Limekys" folder and p
 
 ## ⬆️ Update
 
-If you already have LimeUI older version Game Maker ask you what to do with exists files. If you want to update LimeUI just press "Replace All" then "Import". I try to make the system so that you can replace all files without losing functionality as much as possible, but not in alpha release or major versions.
+If you already have LimeUI older version Game Maker ask you what to do with exists files. If you want to update LimeUI just press "Replace All" then "Import". I try to make the system so that you can replace all files without losing functionality as much as possible, but not in alpha release or major versions.  
+> [!TIP]
+> But it is best to delete the entire LimeUI folder and import a new one.
 
 ![2025_01_17_19_21_GameMaker_80q1nkk9y3](https://github.com/user-attachments/assets/4a03a8db-f5d0-4dcc-b7d9-32b77640d70f)
 
