@@ -52,7 +52,7 @@ game_ui.addContent([
 We also have the ability to place multiple components using the width ratio. To do this, the last component in the array should be an array of ratio numbers from 0 to 1. For example:
 ```gml
 game_ui.addContent([
-	new LuiFlexRow().addContent([
+	new LuiRow().addContent([
 		hello_button, second_button, third_button, [0.3, 0.6, 0.1]
 	])
 ]);
@@ -72,7 +72,7 @@ second_button = new LuiButton({width: 128, height: 32, name: "btn2", text: "Seco
 third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"});
 
 game_ui.addContent([
-	new LuiFlexRow().addContent([
+	new LuiRow().addContent([
 		hello_button, second_button, third_button
 	])
 ]);
@@ -88,7 +88,7 @@ second_button = new LuiButton({height: 32, name: "btn2", text: "Second button"})
 third_button = new LuiButton({width: 128, height: 32, name: "btn3", text: "Third button"});
 
 game_ui.addContent([
-	new LuiFlexRow().addContent([
+	new LuiRow().addContent([
 		hello_button, second_button, third_button
 	])
 ]);
