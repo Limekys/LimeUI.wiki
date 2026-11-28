@@ -1,4 +1,4 @@
-> LIMEUI_VERSION "2025.08.17"
+> LIMEUI_VERSION "2026.11.26"
 
 At the moment LimeUI is designed so that each component has a method addContent. It is quite functional and allows you to add both one component and several components, both at once with the help of chain functions and individually. The main thing is the order in writing the code!
 
