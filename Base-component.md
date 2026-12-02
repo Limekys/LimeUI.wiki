@@ -1,5 +1,7 @@
 > LIMEUI_VERSION "2025.08.17"
 
+> LimeUI documentation has moved. For the current API reference and guides, visit the [LimeUI documentation site](https://limekys.github.io/LimeUI/). This wiki is retained as an archive and may describe older releases.
+
 # LuiBase
 
 The basic constructor of all elements, which contains all the basic functions and logic of each element.  
