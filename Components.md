@@ -1,5 +1,7 @@
 > LIMEUI_VERSION "2025.08.17"
 
+> LimeUI documentation has moved. For the current API reference and guides, visit the [LimeUI documentation site](https://limekys.github.io/LimeUI/). This wiki is retained as an archive and may describe older releases.
+
 All components accept an optional `_params` structure that defines their properties. This structure includes [base parameters](https://github.com/Limekys/LimeUI/wiki/Base-component#luibase) and additional parameters specific to each component, none of which are required. If `x` and `y` are not specified in `_params`, the component is placed on the screen automatically. If `width` and `height` are not provided, they are set automatically according to the context. If the `name` parameter is omitted, the component functions normally but cannot be accessed via the `getElement` method of the main `LuiMain` container. Additional parameters for each component are listed in their respective documentation sections below.
 
 # LuiBox
